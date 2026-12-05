@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1765156070644,
+    "savedAt": 1796445330432,
     "dependencies": []
   },
   "npcs": [
@@ -2362743,17 +2362743,88 @@
       "_id": "01917b23-b4fd-7552-a13d-419522f49a4a"
     },
     {
+      "_id": "01917b23-b656-7552-a13d-4a5b8e6733af",
+      "_hasSpell": false,
       "_hasTrait": true,
+      "_hasEffect": false,
+      "_hasMacro": false,
+      "_isNPCOnly": false,
       "name": "Familiar Strength",
       "_gameId": "FamiliarStrength",
       "all": {
-        "desc": "Familiars gain +$2$% STR/INT/WIS.",
-        "icon": "double-ringed-orb"
+        "desc": "Familiars gain +$2$ STR/INT/WIS.",
+        "icon": "double-ringed-orb",
+        "color": "",
+        "bgColor": ""
+      },
+      "effect": {
+        "tooltip": {
+          "name": "",
+          "color": "",
+          "bgColor": "",
+          "desc": ""
+        },
+        "effect": {
+          "duration": 0,
+          "durationScaleStat": "int",
+          "durationScaleValue": 100,
+          "extra": {
+            "potency": 0,
+            "canRemove": false,
+            "unique": true,
+            "doesTick": false,
+            "persistThroughDeath": false,
+            "canOverlapUniqueIfEquipped": false,
+            "charges": 0,
+            "statChanges": {},
+            "spriteChange": -1
+          }
+        },
+        "effectMeta": {}
+      },
+      "macro": {
+        "name": "",
+        "macro": "",
+        "color": "",
+        "bgColor": "",
+        "key": "",
+        "tooltipDesc": "",
+        "isDefault": false
+      },
+      "spell": {
+        "spellName": "",
+        "maxSkillForGain": 0,
+        "mpCost": 0,
+        "castTime": 0,
+        "cooldown": 0,
+        "potencyMultiplier": 1,
+        "bonusRollsMin": 0,
+        "bonusRollsMax": 0,
+        "willSaveThreshold": 0,
+        "willSavePercent": 0,
+        "skillMultiplierChanges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "spellMeta": {
+          "bonusAgro": 0,
+          "creatureSummoned": [],
+          "fizzledBy": []
+        }
       },
       "trait": {
-        "valuePerTier": 2
-      },
-      "_id": "01917b23-b656-7552-a13d-4a5b8e6733af"
+        "name": "",
+        "desc": "",
+        "borderColor": "",
+        "iconBgColor": "",
+        "iconColor": "",
+        "spellGiven": "",
+        "isAncient": false,
+        "valuePerTier": 2,
+        "statsGiven": {}
+      }
     },
     {
       "_hasTrait": true,
