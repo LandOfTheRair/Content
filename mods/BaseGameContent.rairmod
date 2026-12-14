@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1797261480743,
+    "savedAt": 1797261643145,
     "dependencies": []
   },
   "npcs": [
@@ -2320738,12 +2320738,12 @@
       "alignment": "neutral",
       "level": 35,
       "hp": {
-        "min": 100000,
-        "max": 10000
+        "min": 10000,
+        "max": 100000
       },
       "mp": {
-        "min": 100000,
-        "max": 10000
+        "min": 10000,
+        "max": 100000
       },
       "otherStats": {},
       "usableSkills": [],
