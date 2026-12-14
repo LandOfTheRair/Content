@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1797261643145,
+    "savedAt": 1797261825877,
     "dependencies": []
   },
   "npcs": [
@@ -74617,7 +74617,7 @@
       "maxUpgrades": 0,
       "value": 50,
       "sellValue": 0,
-      "desc": "a golden abacus whose strings twang with the sounds of life   ",
+      "desc": "a golden abacus whose strings twang with the sounds of life",
       "damageClass": "physical",
       "stats": {},
       "randomStats": {},
@@ -74639,7 +74639,8 @@
         "uses": 1
       },
       "isSackable": true,
-      "extendedDesc": ""
+      "extendedDesc": "",
+      "isBeltable": false
     },
     {
       "name": "Thanksgiving Blunderbuss",
@@ -2307340,9 +2307341,13 @@
       "_id": "01916bde-d3d8-7cc5-8172-1a53fda27452"
     },
     {
+      "_id": "01916bde-d3d8-7cc5-8172-26fae437b228",
       "tag": "Frostlands Risa",
+      "name": "",
       "affiliation": "Risan King",
       "hostility": "Never",
+      "allegiance": "Adventurers",
+      "alignment": "neutral",
       "level": 10,
       "hp": {
         "min": 100000,
@@ -2307352,9 +2307357,12 @@
         "min": 100000,
         "max": 100000
       },
+      "otherStats": {},
       "usableSkills": [
         "MagicMissile"
       ],
+      "maxWanderRandomlyDistance": 0,
+      "noLeash": false,
       "items": {
         "equipment": {
           "rightHand": "Risan Royal Spear",
@@ -2307558,7 +2307566,7 @@
                   {
                     "type": "chat",
                     "maxDistance": 4,
-                    "message": "Specifically, if you could rout the legendary Frostfang and bring me his hide, as well as as bringing us the SOURCE of the frozen winds of the yeti, I think a handsomely royal reward would be in order.\n",
+                    "message": "Specifically, if you could rout the legendary Frostfang and bring me his hide, as well as bringing us the SOURCE of the frozen winds of the yeti, I think a handsomely royal reward would be in order.\n",
                     "options": [
                       {
                         "text": "Source? Yetis?",
@@ -2307623,7 +2307631,8 @@
           }
         }
       },
-      "_id": "01916bde-d3d8-7cc5-8172-26fae437b228"
+      "baseEffects": [],
+      "behaviors": []
     },
     {
       "tag": "Frostlands Padili",
@@ -2319848,7 +2319857,7 @@
       "_id": "01922a1a-27e8-7331-be95-587bf24735d0",
       "tag": "Halloween Costumer",
       "name": "Costumier Extraordinaire",
-      "affiliation": "Designer ",
+      "affiliation": "Designer",
       "hostility": "Never",
       "allegiance": "None",
       "alignment": "neutral",
