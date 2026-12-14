@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1797261825877,
+    "savedAt": 1797262885917,
     "dependencies": []
   },
   "npcs": [
@@ -108119,7 +108119,7 @@
       "maxUpgrades": 0,
       "value": 11175,
       "sellValue": 0,
-      "desc": "a steel  shortsword forged by the ancient trees of Elgun",
+      "desc": "a steel shortsword forged by the ancient trees of Elgun",
       "damageClass": "physical",
       "stats": {
         "offense": 5
@@ -559411,7 +559411,7 @@
                 "id": 2438,
                 "name": "",
                 "rotation": 0,
-                "type": "HiddenWall",
+                "type": "SecretWall",
                 "visible": true,
                 "width": 64,
                 "x": 2240,
@@ -559423,7 +559423,7 @@
                 "id": 2530,
                 "name": "",
                 "rotation": 0,
-                "type": "HiddenWall",
+                "type": "SecretWall",
                 "visible": true,
                 "width": 64,
                 "x": 2240,
@@ -559435,7 +559435,7 @@
                 "id": 2541,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 4672,
@@ -1170233,7 +1170233,7 @@
                 "id": 8565,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 2560,
@@ -1170245,7 +1170245,7 @@
                 "id": 8566,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 3392,
@@ -1170353,7 +1170353,7 @@
                 "id": 8612,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 15552,
@@ -1170389,7 +1170389,7 @@
                 "id": 10817,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 1728,
@@ -1170401,7 +1170401,7 @@
                 "id": 10818,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 704,
@@ -1170413,7 +1170413,7 @@
                 "id": 10819,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 1216,
@@ -1170437,7 +1170437,7 @@
                 "id": 10821,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 11648,
@@ -1170449,7 +1170449,7 @@
                 "id": 10822,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 11456,
@@ -1170497,7 +1170497,7 @@
                 "id": 10827,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 8256,
@@ -1170521,7 +1170521,7 @@
                 "id": 10829,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 10688,
@@ -1170533,7 +1170533,7 @@
                 "id": 10830,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 10688,
@@ -1170569,7 +1170569,7 @@
                 "id": 10833,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 9024,
@@ -1170581,7 +1170581,7 @@
                 "id": 10835,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 9024,
@@ -1170593,7 +1170593,7 @@
                 "id": 10964,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 5120,
@@ -1170605,7 +1170605,7 @@
                 "id": 10965,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 7104,
@@ -1170617,7 +1170617,7 @@
                 "id": 11036,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 3456,
@@ -1170629,7 +1170629,7 @@
                 "id": 11037,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 3648,
@@ -1170641,7 +1170641,7 @@
                 "id": 11038,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 3712,
@@ -1170653,7 +1170653,7 @@
                 "id": 11039,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 4224,
@@ -1170665,7 +1170665,7 @@
                 "id": 11040,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 7296,
@@ -1170677,7 +1170677,7 @@
                 "id": 11041,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 4992,
@@ -1170689,7 +1170689,7 @@
                 "id": 11042,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 4992,
@@ -1170701,7 +1170701,7 @@
                 "id": 11138,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 12736,
@@ -1807787,7 +1807787,7 @@
                 "id": 4039,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 2752,
@@ -1807799,7 +1807799,7 @@
                 "id": 4041,
                 "name": "PassWall",
                 "rotation": 0,
-                "type": "PassWall",
+                "type": "PassableWall",
                 "visible": true,
                 "width": 64,
                 "x": 8960,
@@ -2303573,7 +2303573,7 @@
     {
       "name": "Botanist Corpseflower",
       "desc": "Find a Maze Corpseflower and bring it to the Botanist in the Maze.",
-      "giver": "Heniz Botanist",
+      "giver": "Dedlaen Botanist",
       "requirements": {
         "type": "item",
         "item": "Maze Corpseflower",
@@ -2304677,7 +2304677,7 @@
     {
       "name": "Club Access",
       "desc": "Slaying strong Frostlands creatures got you access to a secret club.",
-      "giver": "The Club",
+      "giver": "Canti",
       "requirements": {
         "type": "none"
       },
@@ -2305673,7 +2305673,7 @@
                   {
                     "type": "chat",
                     "maxDistance": 2,
-                    "message": "Greetings traveler. My brother and I are in search of rare chunks of titanium.  For some reason, the living beings of this maze seem to carry an excess of them, compared to most other places we've looked.  If you can bring a chunk to me, I can add some defense to your gear.\n",
+                    "message": "Greetings traveler. My brother and I are in search of rare chunks of titanium. For some reason, the living beings of this maze seem to carry an excess of them, compared to most other places we've looked. If you can bring a chunk to me, I can add some defense to your gear.\n",
                     "options": [
                       {
                         "text": "Okay, we'll see",
@@ -2310665,7 +2310665,7 @@
                           {
                             "type": "chat",
                             "maxDistance": 2,
-                            "message": "Thanks, ${ name }! I've upgraded your item.  And thanks for the meat, I'm going to have a good dinner tonight!\n",
+                            "message": "Thanks, ${ name }! I've upgraded your item. And thanks for the meat, I'm going to have a good dinner tonight!\n",
                             "options": [
                               {
                                 "text": "Awesome, thanks",
@@ -2310708,7 +2310708,7 @@
                   {
                     "type": "chat",
                     "maxDistance": 2,
-                    "message": "Greetings, adventurer. I am the ranger who collects bear meat. You see, I really like bear meat.  It was my destiny to collect it. If you can bring me some bear meat, we can help each other.  I can UPGRADE your gear with it. Well, kinda.\n",
+                    "message": "Greetings, adventurer. I am the ranger who collects bear meat. You see, I really like bear meat. It was my destiny to collect it. If you can bring me some bear meat, we can help each other. I can UPGRADE your gear with it. Well, kinda.\n",
                     "options": [
                       {
                         "text": "Upgrade? With meat?",
@@ -2310729,7 +2310729,7 @@
               {
                 "type": "chat",
                 "maxDistance": 2,
-                "message": "Hold one meat in your left hand, and I'll take that one plus four from your sack.  Hold a piece of gear with no offensive adds in your right hand, and it will be more offensive in combat!\n",
+                "message": "Hold one meat in your left hand, and I'll take that one plus four from your sack. Hold a piece of gear with no offensive adds in your right hand, and it will be more offensive in combat!\n",
                 "options": [
                   {
                     "text": "Sure thing crazy meat man",
@@ -2311528,7 +2311528,7 @@
                   {
                     "type": "chat",
                     "maxDistance": 0,
-                    "message": "Why, hello. It's not often that I get visitors down here in my hidey-hole.  I like to read, they call me the read-agade. Get it?  Anyway, if you can bring me some BOOKS to stave off the boredom of my already-vast collection, I'd be grateful.  Those muscleheads above us have some novels I've not yet read.  They're too dimwitted to understand the intricacies of the words on the page, so I'd appreciate them being given to someone who does.  Me, that is. Be warned though, those barbarians rip apart books on the regular.\n",
+                    "message": "Why, hello. It's not often that I get visitors down here in my hidey-hole. I like to read, they call me the read-agade. Get it? Anyway, if you can bring me some BOOKS to stave off the boredom of my already-vast collection, I'd be grateful. Those muscleheads above us have some novels I've not yet read. They're too dimwitted to understand the intricacies of the words on the page, so I'd appreciate them being given to someone who does. Me, that is. Be warned though, those barbarians rip apart books on the regular.\n",
                     "options": [
                       {
                         "text": "What books?",
@@ -2311549,7 +2311549,7 @@
               {
                 "type": "chat",
                 "maxDistance": 0,
-                "message": "Books, books. Ah yes. Rewards, you want one, yes?  If you bring me a book and hold it in your right hand, I'll give you a potion to permanently increase your health.  It's very handy. Be warned that it does have limitations.\n",
+                "message": "Books, books. Ah yes. Rewards, you want one, yes? If you bring me a book and hold it in your right hand, I'll give you a potion to permanently increase your health. It's very handy. Be warned that it does have limitations.\n",
                 "options": [
                   {
                     "text": "I'll find some books",
@@ -2311791,7 +2311791,7 @@
                           {
                             "type": "chat",
                             "maxDistance": 2,
-                            "message": "Thanks, ${ name }! I've upgraded your item.  And thanks for the rocks, heheh. I'm gonna be the smartest rock in this cave.\n",
+                            "message": "Thanks, ${ name }! I've upgraded your item. And thanks for the rocks, heheh. I'm gonna be the smartest rock in this cave.\n",
                             "options": [
                               {
                                 "text": "Awesome, thanks",
@@ -2311834,7 +2311834,7 @@
                   {
                     "type": "chat",
                     "maxDistance": 2,
-                    "message": "Hey! You! Help! I'm trapped in here. At least I think so. Name's Rocky, I'm a golem or somethin'.  They made me smart and stuff but I seem to be stuck between a ROCK and a hard place. Ha ha.\n",
+                    "message": "Hey! You! Help! I'm trapped in here. At least I think so. Name's Rocky, I'm a golem or somethin'. They made me smart and stuff but I seem to be stuck between a ROCK and a hard place. Ha ha.\n",
                     "options": [
                       {
                         "text": "Rocks? Hard places?",
@@ -2311855,7 +2311855,7 @@
               {
                 "type": "chat",
                 "maxDistance": 2,
-                "message": "Yeah! Yeah! Get it, 'cause I'm made of rocks and we're in a place made of- nevermind.  Anyway, I can UPGRADE your gear to make it hard as a rock. Heh heh.  You might have a lil' trouble finding 'em though, I don't think these guys are as smart as me.\n",
+                "message": "Yeah! Yeah! Get it, 'cause I'm made of rocks and we're in a place made of- nevermind. Anyway, I can UPGRADE your gear to make it hard as a rock. Heh heh. You might have a lil' trouble finding 'em though, I don't think these guys are as smart as me.\n",
                 "options": [
                   {
                     "text": "You can upgrade my gear?",
@@ -2311874,7 +2311874,7 @@
               {
                 "type": "chat",
                 "maxDistance": 2,
-                "message": "Hold one golem brain in your left hand, and I'll take that one plus four from your sack.  Hold a piece of gear that I haven't upgraded in your right hand, and it will help you be more defensive in combat!\n",
+                "message": "Hold one golem brain in your left hand, and I'll take that one plus four from your sack. Hold a piece of gear that I haven't upgraded in your right hand, and it will help you be more defensive in combat!\n",
                 "options": [
                   {
                     "text": "I'll bring the brains",
@@ -2311985,7 +2311985,7 @@
               {
                 "type": "chat",
                 "maxDistance": 2,
-                "message": "Yes! Many creatures have value beyond killing them, you can take their corpses to the tanner on the south side of town.  He can tan their hides and give you some armor in return. Interested? Hold the tanned hide of a deer in your right hand and I'll upgrade it for you.\n",
+                "message": "Yes! Many creatures have value beyond killing them, you can take their corpses to the tanner on the south side of town. He can tan their hides and give you some armor in return. Interested? Hold the tanned hide of a deer in your right hand and I'll upgrade it for you.\n",
                 "options": [
                   {
                     "text": "You got it",
@@ -2313911,7 +2313911,7 @@
               {
                 "type": "chat",
                 "maxDistance": 4,
-                "message": "The fruit tasted too good. The effects were too great. What is now the Heniz was formed because of their dedication to the dark arts. They stole apples -- too many apples. They craved the knowledge. You can probably guess -- the royal faction didn't take too kindly to this, and every thief was exiled from the land.  Thus, they made their home in the bog, where they now exist solely to pillage from the Steffen.\n",
+                "message": "The fruit tasted too good. The effects were too great. What is now the Heniz was formed because of their dedication to the dark arts. They stole apples -- too many apples. They craved the knowledge. You can probably guess -- the royal faction didn't take too kindly to this, and every thief was exiled from the land. Thus, they made their home in the bog, where they now exist solely to pillage from the Steffen.\n",
                 "options": [
                   {
                     "text": "That's insane",
@@ -2315352,7 +2315352,7 @@
                   {
                     "type": "chat",
                     "maxDistance": 0,
-                    "message": "Ah, thank you ${ name }! I see you've brought me the skull of the feared yeti.  Now go out into the world and do great things! The exit is to the north, through a winding cave.\n",
+                    "message": "Ah, thank you ${ name }! I see you've brought me the skull of the feared yeti. Now go out into the world and do great things! The exit is to the north, through a winding cave.\n",
                     "options": [
                       {
                         "text": "Thanks, old man",
@@ -2315365,7 +2315365,7 @@
                   {
                     "type": "chat",
                     "maxDistance": 0,
-                    "message": "Hello and welcome to The Land of the Rair, ${ name }! It looks like you're stuck in here with me.  But fret not, I can HELP you!\n",
+                    "message": "Hello and welcome to The Land of the Rair, ${ name }! It looks like you're stuck in here with me. But fret not, I can HELP you!\n",
                     "options": [
                       {
                         "text": "How can you help?",
@@ -2315386,7 +2315386,7 @@
               {
                 "type": "chat",
                 "maxDistance": 0,
-                "message": "Yes, I can help you, and you can help me. If you kill the nearby YETI and bring me his SKULL - just hold it in your right hand.  If ya do that, I can give you a REWARD that will help you out there. I can also help you find the PROFESSION trainers.\n",
+                "message": "Yes, I can help you, and you can help me. If you kill the nearby YETI and bring me his SKULL - just hold it in your right hand. If ya do that, I can give you a REWARD that will help you out there. I can also help you find the PROFESSION trainers.\n",
                 "options": [
                   {
                     "text": "What yeti?",
@@ -2315417,7 +2315417,7 @@
               {
                 "type": "chat",
                 "maxDistance": 0,
-                "message": "Yes, yes. There is a yeti in the forest to the east. He plagues this small town, and no one would miss him if he were to, erm, expire.  You may want to dedicate to a PROFESSION before taking him on, though.\n",
+                "message": "Yes, yes. There is a yeti in the forest to the east. He plagues this small town, and no one would miss him if he were to, erm, expire. You may want to dedicate to a PROFESSION before taking him on, though.\n",
                 "options": [
                   {
                     "text": "A profession?",
@@ -2315436,7 +2315436,7 @@
               {
                 "type": "chat",
                 "maxDistance": 0,
-                "message": "Yeti skulls happen to be a prized item in these parts. No, I'm not some sort of weirdo! I'll trade you a REWARD for his skull.  Just hold it in your hand, and greet me again! Note also that the skull must BELONG to you!\n",
+                "message": "Yeti skulls happen to be a prized item in these parts. No, I'm not some sort of weirdo! I'll trade you a REWARD for his skull. Just hold it in your hand, and greet me again! Note also that the skull must BELONG to you!\n",
                 "options": [
                   {
                     "text": "A reward for what?",
@@ -2315459,7 +2315459,7 @@
               {
                 "type": "chat",
                 "maxDistance": 0,
-                "message": "Yes, yes. Some items have a faint warm sensation upon grasping them.  It truly is a strange phenomena, but it means that you own that item, and no one else can use it.  That's how I'll know you've completed your trial!\n",
+                "message": "Yes, yes. Some items have a faint warm sensation upon grasping them. It truly is a strange phenomena, but it means that you own that item, and no one else can use it. That's how I'll know you've completed your trial!\n",
                 "options": [
                   {
                     "text": "Interesting...",
@@ -2320520,7 +2320520,7 @@
                   {
                     "type": "chat",
                     "maxDistance": 4,
-                    "message": "I've been working on an experiment to boost resistances in this harsh land. If you can bring me two pair of bracers - one that boosts poison resistance, and one that boosts disease resistance, I think I can make you something that does both.  Make sure to hold the poison ones in your right hand, so I can tell the difference!\n",
+                    "message": "I've been working on an experiment to boost resistances in this harsh land. If you can bring me two pair of bracers - one that boosts poison resistance, and one that boosts disease resistance, I think I can make you something that does both. Make sure to hold the poison ones in your right hand, so I can tell the difference!\n",
                     "options": [
                       {
                         "text": "I'll see what I can do",
@@ -2320790,7 +2320790,7 @@
               {
                 "type": "chat",
                 "maxDistance": 2,
-                "message": "Yes, our humble tree town is regularly beset by all manner of dark magics! Like those cursed plants...  I think the brigands capture the children and take them to a practicioner of dark magic.  Queen knows they're not capable of performing any kind of powerful magic themselves!\n",
+                "message": "Yes, our humble tree town is regularly beset by all manner of dark magics! Like those cursed plants... I think the brigands capture the children and take them to a practicioner of dark magic. Queen knows they're not capable of performing any kind of powerful magic themselves!\n",
                 "options": [
                   {
                     "text": "I'll try to help",
@@ -2320866,7 +2320866,7 @@
                   {
                     "type": "chat",
                     "maxDistance": 2,
-                    "message": "Greetings adventurer. Would you like to challenge the local bandit lord?  If you'd like to take the children back from her, you'll have to do it by force. As such, this is a challenge that will test your mettle. Would you like to LEARN more about it?\n",
+                    "message": "Greetings adventurer. Would you like to challenge the local bandit lord? If you'd like to take the children back from her, you'll have to do it by force. As such, this is a challenge that will test your mettle. Would you like to LEARN more about it?\n",
                     "options": [
                       {
                         "text": "Tell me more",
@@ -2320905,7 +2320905,7 @@
                   {
                     "type": "chat",
                     "maxDistance": 2,
-                    "message": "In this challenge, you will have to fight off increasingly powerful waves of bandits.  There will be children that are in the caves, and must be protected.  As time goes on, you might find more children to protect.  For each child alive at the end of the encounter, you will gain an additional reward.  Lose no child, and you will get a bonus reward, too. Lose each child, and fail immediately. Additionally, there are different levels of difficulty.  If you would like to attempt this challenge, you can tell me BREEZE, AVERAGE, or CHALLENGE for the different levels.\n",
+                    "message": "In this challenge, you will have to fight off increasingly powerful waves of bandits. There will be children that are in the caves, and must be protected. As time goes on, you might find more children to protect. For each child alive at the end of the encounter, you will gain an additional reward. Lose no child, and you will get a bonus reward, too. Lose each child, and fail immediately. Additionally, there are different levels of difficulty. If you would like to attempt this challenge, you can tell me BREEZE, AVERAGE, or CHALLENGE for the different levels.\n",
                     "options": [
                       {
                         "text": "Easy breezy",
@@ -2321208,7 +2321208,7 @@
                   {
                     "type": "chat",
                     "maxDistance": 4,
-                    "message": "We're struggling with a local crowd of bandits.  I don't know how much help you'll be. They're very strong, and you're... not.\n",
+                    "message": "We're struggling with a local crowd of bandits. I don't know how much help you'll be. They're very strong, and you're... not.\n",
                     "options": [
                       {
                         "text": "Fine then",
@@ -2326115,7 +2326115,7 @@
           },
           {
             "name": "Royalty",
-            "description": "You may never have picked up a sword in your life, but you are very well read, knowledgable, and wealthy.  You come from a long line of nobles that originates in the East.\nYou ally with the Steffen, a society of noble Warriors and Healers.\n",
+            "description": "You may never have picked up a sword in your life, but you are very well read, knowledgable, and wealthy. You come from a long line of nobles that originates in the East.\nYou ally with the Steffen, a society of noble Warriors and Healers.\n",
             "statMods": {
               "str": -2,
               "dex": -2,
@@ -2326139,7 +2326139,7 @@
           },
           {
             "name": "Underground",
-            "description": "You live underground. You train daily by punching rocks. It is not the smartest choice, but you do it anyway.  You have not seen yourself since you were young, so your appearance is lacking.\n",
+            "description": "You live underground. You train daily by punching rocks. It is not the smartest choice, but you do it anyway. You have not seen yourself since you were young, so your appearance is lacking.\n",
             "statMods": {
               "str": 3,
               "dex": 3,
@@ -2326152,7 +2326152,7 @@
           },
           {
             "name": "Wilderness",
-            "description": "You spend a lot of time in the wilderness, away from society.  This gives you lots of time to read, and you happen to like practicing magic with the spellbooks you have found.\n",
+            "description": "You spend a lot of time in the wilderness, away from society. This gives you lots of time to read, and you happen to like practicing magic with the spellbooks you have found.\n",
             "statMods": {
               "str": -2,
               "dex": -2,
