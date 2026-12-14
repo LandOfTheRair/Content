@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1796445330432,
+    "savedAt": 1797261480743,
     "dependencies": []
   },
   "npcs": [
@@ -48678,7 +48678,7 @@
           "chance": 1
         },
         {
-          "result": "EnergyShield",
+          "result": "Protection",
           "chance": 1
         },
         {
@@ -50391,7 +50391,7 @@
           "chance": 1
         },
         {
-          "result": "ThrustStrike",
+          "result": "Thruststrike",
           "chance": 1
         }
       ],
@@ -52591,20 +52591,20 @@
       "skillOnKill": 35,
       "otherStats": {},
       "hp": {
-        "min": 1954,
-        "max": 2300
+        "min": 1466,
+        "max": 1724
       },
       "mp": {
-        "min": 1700,
-        "max": 2000
+        "min": 3400,
+        "max": 4000
       },
       "giveXp": {
-        "min": 4200,
-        "max": 5000
+        "min": 5250,
+        "max": 6250
       },
       "gold": {
-        "min": 1000,
-        "max": 1600
+        "min": 1500,
+        "max": 2400
       },
       "monsterGroup": "Crazed",
       "avoidWater": false,
@@ -52647,7 +52647,7 @@
           "chance": 1
         },
         {
-          "result": "Darkvision",
+          "result": "DarkVision",
           "chance": 5
         },
         {
@@ -2390933,7 +2390933,7 @@
                   },
                   {
                     "maxLevel": 1,
-                    "name": "FrostFireMist",
+                    "name": "",
                     "requires": ""
                   },
                   {
