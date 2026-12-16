@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1797262885917,
+    "savedAt": 1797436873876,
     "dependencies": []
   },
   "npcs": [
@@ -74643,22 +74643,41 @@
       "isBeltable": false
     },
     {
-      "name": "Thanksgiving Blunderbuss",
-      "desc": "a standard blunderbuss used primarily in the Turkey Forest",
-      "tier": 2,
-      "type": "ranged",
-      "value": 5,
+      "_id": "01916bde-d3c7-7cc5-8125-02c915e1efbf",
       "sprite": 554,
-      "destroyOnDrop": true,
+      "quality": 0,
+      "name": "Thanksgiving Blunderbuss",
       "itemClass": "Blunderbuss",
+      "maxUpgrades": 0,
+      "value": 5,
+      "sellValue": 0,
+      "desc": "a standard blunderbuss used primarily in the Turkey Forest",
+      "damageClass": "physical",
       "stats": {},
+      "randomStats": {},
+      "type": "ranged",
+      "secondaryType": "twohanded",
+      "trait": {
+        "level": 0
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
+      },
+      "requirements": {
+        "level": 10
+      },
+      "tier": 2,
+      "destroyOnDrop": true,
       "isBeltable": true,
       "isSackable": false,
       "twoHanded": true,
-      "secondaryType": "twohanded",
       "canShoot": true,
       "attackRange": 5,
-      "_id": "01916bde-d3c7-7cc5-8125-02c915e1efbf"
+      "proneChance": 5
     },
     {
       "_id": "01916bde-d3c7-7cc5-8125-08c31db9853b",
@@ -74688,6 +74707,9 @@
           "min": 0,
           "max": 0
         }
+      },
+      "requirements": {
+        "level": 15
       },
       "tier": 4,
       "binds": true,
@@ -79919,21 +79941,41 @@
       "_id": "01916bde-d3d3-7cc5-812e-dce416a77d83"
     },
     {
+      "_id": "01916bde-d3d3-7cc5-812e-e3e12daa8bd7",
+      "sprite": 203,
+      "quality": 0,
       "name": "Thanksgiving Arrows",
+      "itemClass": "Arrow",
+      "maxUpgrades": 0,
+      "value": 75,
+      "sellValue": 0,
+      "desc": "a bunch of silver arrows backed with turkey feathers",
+      "damageClass": "physical",
       "stats": {
         "dex": 1,
         "offense": 1
       },
+      "randomStats": {},
+      "type": "martial",
+      "trait": {
+        "level": 0
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
+      },
+      "requirements": {
+        "level": 10
+      },
       "tier": 2,
       "shots": 50000,
-      "sprite": 203,
-      "desc": "a bunch of silver arrows backed with turkey feathers",
-      "value": 75,
-      "itemClass": "Arrow",
-      "type": "martial",
       "isSackable": true,
       "isBeltable": true,
-      "_id": "01916bde-d3d3-7cc5-812e-e3e12daa8bd7"
+      "proneChance": 0,
+      "attackRange": 0
     },
     {
       "name": "Christmas Snowball",
@@ -80669,7 +80711,16 @@
       "_id": "01916bde-d3d3-7cc5-812f-e52c07369f1f"
     },
     {
+      "_id": "01916bde-d3d3-7cc5-812f-ee19ea262944",
+      "sprite": 569,
+      "quality": 0,
       "name": "Thanksgiving Pilgrim Boots",
+      "itemClass": "Boots",
+      "maxUpgrades": 1,
+      "value": 2500,
+      "sellValue": 0,
+      "desc": "a plain pair of clogs found traditionally in the Turkey Forest",
+      "damageClass": "physical",
       "stats": {
         "move": 1,
         "offense": 3,
@@ -80677,16 +80728,27 @@
         "agi": 2,
         "dex": 2
       },
-      "tier": 3,
-      "maxUpgrades": 1,
-      "sprite": 569,
-      "desc": "a plain pair of clogs found traditionally in the Turkey Forest",
-      "value": 2500,
-      "binds": true,
-      "itemClass": "Boots",
+      "randomStats": {},
       "type": "martial",
+      "trait": {
+        "level": 0
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
+      },
+      "requirements": {
+        "level": 15
+      },
+      "tier": 4,
+      "binds": true,
       "isSackable": true,
-      "_id": "01916bde-d3d3-7cc5-812f-ee19ea262944"
+      "proneChance": 0,
+      "attackRange": 0,
+      "isBeltable": false
     },
     {
       "_id": "01916bde-d3d3-7cc5-812f-f4d8ee10ea48",
@@ -85959,26 +86021,46 @@
       "_id": "01916bde-d3d3-7cc5-8136-28fa5c83f964"
     },
     {
+      "_id": "01916bde-d3d3-7cc5-8136-336ca8645c18",
+      "sprite": 567,
+      "quality": 0,
       "name": "Thanksgiving Pilgrim Cloak",
+      "itemClass": "Cloak",
+      "maxUpgrades": 1,
+      "value": 3500,
+      "sellValue": 0,
+      "desc": "a silky dark cloak with an ivory-white tie holding it together",
+      "damageClass": "physical",
       "stats": {
         "offense": 3,
         "defense": 3,
         "magicalResist": 25
       },
+      "randomStats": {},
+      "type": "martial",
+      "trait": {
+        "level": 0
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
+      },
       "useEffect": {
         "name": "Succor",
         "potency": 15,
+        "duration": 0,
         "uses": -1
       },
-      "desc": "a silky dark cloak with an ivory-white tie holding it together",
-      "value": 3500,
-      "sprite": 567,
+      "requirements": {
+        "level": 15
+      },
       "binds": true,
-      "maxUpgrades": 1,
-      "itemClass": "Cloak",
-      "type": "martial",
       "isSackable": true,
-      "_id": "01916bde-d3d3-7cc5-8136-336ca8645c18"
+      "isBeltable": false,
+      "tier": 4
     },
     {
       "name": "Tower Broadsword Weak",
@@ -86015,8 +86097,8 @@
       "stats": {
         "weaponArmorClass": 6,
         "accuracy": 3,
-        "offense": 2,
-        "defense": 2
+        "offense": 3,
+        "defense": 3
       },
       "randomStats": {},
       "type": "sword",
@@ -86037,7 +86119,8 @@
       "isBeltable": true,
       "isSackable": false,
       "proneChance": 0,
-      "attackRange": 0
+      "attackRange": 0,
+      "extendedDesc": ""
     },
     {
       "name": "Frostlands Brigand Broadsword",
@@ -88203,40 +88286,76 @@
       "_id": "01916bde-d3d4-7cc5-8138-c505052ebd88"
     },
     {
+      "_id": "01916bde-d3d4-7cc5-8138-cbf3eaf48806",
+      "sprite": 217,
+      "quality": 0,
       "name": "Thanksgiving Turkey Skin",
+      "itemClass": "Fur",
+      "maxUpgrades": 1,
+      "value": 1600,
+      "sellValue": 0,
       "desc": "the soft skin of a delicate turkey",
+      "damageClass": "physical",
       "stats": {
         "armorClass": 12,
         "defense": 5,
         "agi": 1,
         "mitigation": 10
       },
-      "maxUpgrades": 1,
-      "value": 1600,
-      "sprite": 217,
-      "itemClass": "Fur",
+      "randomStats": {},
       "type": "martial",
+      "trait": {
+        "level": 0
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
+      },
+      "requirements": {
+        "level": 15
+      },
       "isBeltable": false,
       "isSackable": true,
-      "_id": "01916bde-d3d4-7cc5-8138-cbf3eaf48806"
+      "tier": 4
     },
     {
+      "_id": "01916bde-d3d4-7cc5-8138-d30ba03f92c9",
+      "sprite": 217,
+      "quality": 0,
       "name": "Thanksgiving King Gobbler Skin",
+      "itemClass": "Fur",
+      "maxUpgrades": 1,
+      "value": 1600,
+      "sellValue": 0,
       "desc": "the refined skin of an aged turkey",
+      "damageClass": "physical",
       "stats": {
         "armorClass": 17,
         "defense": 10,
         "agi": 2,
         "mitigation": 10
       },
-      "maxUpgrades": 1,
-      "value": 1600,
-      "sprite": 217,
-      "itemClass": "Fur",
+      "randomStats": {},
       "type": "martial",
+      "trait": {
+        "level": 0
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
+      },
+      "requirements": {
+        "level": 15
+      },
       "isBeltable": false,
       "isSackable": true,
-      "_id": "01916bde-d3d4-7cc5-8138-d30ba03f92c9"
+      "tier": 4
     },
     {
       "name": "Christmas Reindeer Skin",
@@ -88446,27 +88565,41 @@
       "_id": "01916bde-d3d4-7cc5-8139-0fef5df22666"
     },
     {
-      "name": "Catacombs Griffon Fur",
+      "_id": "01916bde-d3d4-7cc5-8139-14698f63f25b",
+      "sprite": 219,
       "quality": 5,
+      "name": "Catacombs Griffon Fur",
+      "itemClass": "Fur",
+      "maxUpgrades": 1,
+      "value": 1165,
+      "sellValue": 0,
       "desc": "the tanned fur of an underground griffon",
+      "damageClass": "physical",
       "stats": {
-        "fireResist": 500,
-        "iceResist": 500,
+        "fireResist": 400,
+        "iceResist": 400,
         "armorClass": 30,
         "defense": 5,
         "mitigation": 10
       },
-      "maxUpgrades": 1,
-      "value": 1165,
-      "sprite": 219,
+      "randomStats": {},
+      "type": "martial",
+      "trait": {
+        "level": 0
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
+      },
       "requirements": {
         "level": 30
       },
-      "itemClass": "Fur",
-      "type": "martial",
       "isBeltable": false,
       "isSackable": true,
-      "_id": "01916bde-d3d4-7cc5-8139-14698f63f25b"
+      "extendedDesc": ""
     },
     {
       "name": "Alchemical Mistake",
@@ -93596,8 +93729,8 @@
       "damageClass": "physical",
       "stats": {
         "armorClass": 2,
-        "weaponArmorClass": 2,
-        "offense": 3
+        "weaponArmorClass": 3,
+        "offense": 4
       },
       "randomStats": {},
       "type": "polearm",
@@ -93620,7 +93753,8 @@
       "isSackable": false,
       "twoHanded": true,
       "attackRange": 1,
-      "proneChance": 5
+      "proneChance": 5,
+      "extendedDesc": ""
     },
     {
       "_id": "01916bde-d3d4-7cc5-813f-647e734b9c9b",
@@ -94030,7 +94164,7 @@
       "damageClass": "physical",
       "stats": {
         "armorClass": 13,
-        "weaponArmorClass": 15,
+        "weaponArmorClass": 20,
         "defense": 5,
         "offense": 5
       },
@@ -94055,7 +94189,8 @@
       "isSackable": false,
       "twoHanded": true,
       "attackRange": 1,
-      "proneChance": 5
+      "proneChance": 5,
+      "extendedDesc": ""
     },
     {
       "name": "Antanian Greatmace",
@@ -94163,24 +94298,44 @@
       "_id": "01916bde-d3d4-7cc5-813f-dad4f2c9581d"
     },
     {
+      "_id": "01916bde-d3d4-7cc5-813f-e0983493bc60",
+      "sprite": 568,
+      "quality": 0,
       "name": "Thanksgiving Pilgrim Hat",
+      "itemClass": "Hat",
+      "maxUpgrades": 1,
+      "value": 3500,
+      "sellValue": 0,
+      "desc": "a traditional pilgrim hat",
+      "damageClass": "physical",
       "stats": {
         "offense": 3,
         "defense": 3
       },
+      "randomStats": {},
+      "type": "martial",
+      "trait": {
+        "level": 0
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
+      },
       "equipEffect": {
         "name": "TrueSight",
-        "potency": 1
+        "potency": 1,
+        "duration": 0
       },
-      "maxUpgrades": 1,
-      "sprite": 568,
-      "desc": "a traditional pilgrim hat",
-      "value": 3500,
+      "requirements": {
+        "level": 15
+      },
       "binds": true,
-      "itemClass": "Hat",
-      "type": "martial",
       "isSackable": true,
-      "_id": "01916bde-d3d4-7cc5-813f-e0983493bc60"
+      "isBeltable": false,
+      "tier": 4
     },
     {
       "name": "Christmas Top Hat",
@@ -94314,8 +94469,8 @@
       "desc": "a hefty riyan greatsword",
       "damageClass": "physical",
       "stats": {
-        "offense": 6,
-        "accuracy": -2
+        "offense": 7,
+        "accuracy": -1
       },
       "randomStats": {},
       "type": "twohanded",
@@ -94337,7 +94492,8 @@
       "isSackable": false,
       "twoHanded": true,
       "proneChance": 5,
-      "attackRange": 0
+      "attackRange": 0,
+      "extendedDesc": ""
     },
     {
       "name": "Maze Revenant Greatsword",
@@ -94734,7 +94890,7 @@
       "damageClass": "physical",
       "stats": {
         "accuracy": -3,
-        "offense": 4
+        "offense": 5
       },
       "randomStats": {},
       "type": "mace",
@@ -94755,7 +94911,8 @@
       "isBeltable": true,
       "isSackable": true,
       "proneChance": 0,
-      "attackRange": 0
+      "attackRange": 0,
+      "extendedDesc": ""
     },
     {
       "_id": "01916bde-d3d4-7cc5-8140-a1e24d29aaa5",
@@ -94954,7 +95111,8 @@
       "desc": "a hefty longbow made of a riyan wood",
       "damageClass": "physical",
       "stats": {
-        "accuracy": 3
+        "accuracy": 3,
+        "offense": 1
       },
       "randomStats": {},
       "type": "ranged",
@@ -94978,7 +95136,8 @@
       "twoHanded": true,
       "canShoot": true,
       "attackRange": 5,
-      "proneChance": 5
+      "proneChance": 5,
+      "extendedDesc": ""
     },
     {
       "name": "Ether Longbow",
@@ -96276,7 +96435,7 @@
       "quality": 0,
       "name": "Catacombs Mace 5F",
       "itemClass": "Mace",
-      "maxUpgrades": 3,
+      "maxUpgrades": 1,
       "value": 2525,
       "sellValue": 0,
       "desc": "a regal ancient mace crafted in the ancient Risan kingdom",
@@ -96306,7 +96465,8 @@
       "isBeltable": true,
       "isSackable": false,
       "proneChance": 5,
-      "attackRange": 0
+      "attackRange": 0,
+      "extendedDesc": ""
     },
     {
       "name": "Antanian Ring",
@@ -97401,11 +97561,11 @@
       "randomStats": {
         "defense": {
           "min": 1,
-          "max": 10
+          "max": 7
         },
         "offense": {
           "min": 1,
-          "max": 10
+          "max": 7
         }
       },
       "type": "martial",
@@ -97423,7 +97583,9 @@
         "level": 15
       },
       "binds": true,
-      "isSackable": true
+      "isSackable": true,
+      "isBeltable": false,
+      "extendedDesc": ""
     },
     {
       "name": "Basic Machleum Ring",
@@ -97874,30 +98036,45 @@
       "_id": "01916bde-d3d5-7cc5-8144-461e594714fd"
     },
     {
+      "_id": "01916bde-d3d5-7cc5-8144-4fc8ed93b6c0",
+      "sprite": 380,
+      "quality": 0,
       "name": "Frostlands Brigand Combat Robe",
+      "itemClass": "Robe",
+      "maxUpgrades": 1,
+      "value": 17004,
+      "sellValue": 0,
+      "desc": "a yellow robe sewn with a black hem",
+      "damageClass": "physical",
+      "stats": {},
       "randomStats": {
         "offense": {
           "min": 0,
-          "max": 10
+          "max": 7
         },
         "defense": {
           "min": 0,
-          "max": 10
+          "max": 7
         }
       },
-      "maxUpgrades": 1,
-      "desc": "a yellow robe sewn with a black hem",
-      "value": 17004,
-      "sprite": 380,
-      "binds": true,
+      "type": "martial",
+      "trait": {
+        "level": 0
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
+      },
       "requirements": {
         "level": 21
       },
-      "itemClass": "Robe",
-      "type": "martial",
-      "stats": {},
+      "binds": true,
       "isSackable": true,
-      "_id": "01916bde-d3d5-7cc5-8144-4fc8ed93b6c0"
+      "isBeltable": false,
+      "extendedDesc": ""
     },
     {
       "name": "Catacombs Robe 1F",
@@ -101776,7 +101953,16 @@
       "_id": "01916bde-d3d5-7cc5-814a-5516c16b800a"
     },
     {
+      "_id": "01916bde-d3d5-7cc5-814a-5ce09720cd32",
+      "sprite": 515,
+      "quality": 0,
       "name": "Crafted Brainburst Soronite Shield",
+      "itemClass": "Shield",
+      "maxUpgrades": 0,
+      "value": 12333,
+      "sellValue": 0,
+      "desc": "a highly reflective shield, inscribed with an imposing Energyowl",
+      "damageClass": "physical",
       "stats": {
         "armorClass": 30,
         "defense": 6,
@@ -101784,22 +101970,28 @@
         "accuracy": 0,
         "mitigation": 5
       },
-      "tier": 7,
-      "desc": "a highly reflective shield, inscribed with an imposing Energyowl",
-      "value": 12333,
-      "sprite": 515,
+      "randomStats": {},
+      "type": "mace",
       "trait": {
         "name": "EnergyFocus",
-        "level": 1
+        "level": 2
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
       },
       "requirements": {
         "level": 40
       },
-      "itemClass": "Shield",
-      "type": "mace",
+      "tier": 7,
       "isBeltable": true,
       "isSackable": false,
-      "_id": "01916bde-d3d5-7cc5-814a-5ce09720cd32"
+      "proneChance": 0,
+      "attackRange": 0,
+      "extendedDesc": ""
     },
     {
       "name": "Crafted Bodybreak Soronite Shield",
@@ -102858,38 +103050,68 @@
       "attackRange": 0
     },
     {
+      "_id": "01916bde-d3d5-7cc5-814b-8b163b7b8f91",
+      "sprite": 711,
+      "quality": 0,
       "name": "Halloween Zombie Staff",
+      "itemClass": "Staff",
+      "maxUpgrades": 1,
+      "value": 4000,
+      "sellValue": 0,
+      "desc": "an wooden staff made of a rotten tree, pulsating with an eerie glow",
+      "damageClass": "physical",
       "stats": {
         "offense": 3,
         "defense": 3,
         "mpregen": 10
       },
-      "maxUpgrades": 1,
-      "desc": "an wooden staff made of a rotten tree, pulsating with an eerie glow",
-      "tier": 4,
+      "randomStats": {},
       "type": "staff",
-      "value": 4000,
-      "sprite": 711,
-      "animation": 14,
-      "binds": true,
-      "breakEffect": {
-        "name": "EnergyWave",
-        "potency": 25000
+      "trait": {
+        "level": 0
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
       },
       "useEffect": {
         "name": "Resurrect",
         "potency": 1,
+        "duration": 0,
         "uses": -1
       },
-      "itemClass": "Staff",
+      "breakEffect": {
+        "name": "EnergyWave",
+        "potency": 25000,
+        "duration": 0
+      },
+      "requirements": {
+        "level": 15
+      },
+      "tier": 4,
+      "animation": 14,
+      "binds": true,
       "isBeltable": true,
       "isSackable": false,
       "twoHanded": true,
       "proneChance": 10,
-      "_id": "01916bde-d3d5-7cc5-814b-8b163b7b8f91"
+      "attackRange": 0,
+      "extendedDesc": ""
     },
     {
+      "_id": "01916bde-d3d5-7cc5-814b-914935ac3661",
+      "sprite": 566,
+      "quality": 0,
       "name": "Thanksgiving Gobbler Staff",
+      "itemClass": "Staff",
+      "maxUpgrades": 1,
+      "value": 4000,
+      "sellValue": 0,
+      "desc": "an ornate staff made from the trees in the Turkey Forest and embedded with turkey feathers",
+      "damageClass": "physical",
       "stats": {
         "offense": 3,
         "defense": 3,
@@ -102899,16 +103121,17 @@
         "wil": 2,
         "mpregen": 10
       },
-      "maxUpgrades": 1,
-      "desc": "an ornate staff made from the trees in the Turkey Forest and embedded with turkey feathers",
-      "tier": 4,
+      "randomStats": {},
       "type": "staff",
-      "value": 4000,
-      "sprite": 566,
-      "binds": true,
-      "breakEffect": {
-        "name": "EnergyWave",
-        "potency": 25000
+      "trait": {
+        "level": 0
+      },
+      "randomTrait": {
+        "name": [],
+        "level": {
+          "min": 0,
+          "max": 0
+        }
       },
       "useEffect": {
         "name": "FindFamiliarTurkey",
@@ -102916,12 +103139,22 @@
         "duration": 7200,
         "uses": -1
       },
-      "itemClass": "Staff",
+      "breakEffect": {
+        "name": "EnergyWave",
+        "potency": 25000,
+        "duration": 0
+      },
+      "requirements": {
+        "level": 15
+      },
+      "tier": 4,
+      "binds": true,
       "isBeltable": true,
       "isSackable": false,
       "twoHanded": true,
       "proneChance": 10,
-      "_id": "01916bde-d3d5-7cc5-814b-914935ac3661"
+      "attackRange": 0,
+      "extendedDesc": ""
     },
     {
       "name": "Christmas Candy Staff",
@@ -102981,6 +103214,9 @@
         "name": "EnergyWave",
         "potency": 25000,
         "duration": 0
+      },
+      "requirements": {
+        "level": 15
       },
       "tier": 4,
       "binds": true,
@@ -103344,7 +103580,7 @@
       "quality": 0,
       "name": "Catacombs Staff 5F",
       "itemClass": "Staff",
-      "maxUpgrades": 3,
+      "maxUpgrades": 1,
       "value": 2759,
       "sellValue": 0,
       "desc": "a regal wooden staff carved from wood from the ancient Risan kingdom",
@@ -103380,7 +103616,8 @@
       "isSackable": false,
       "twoHanded": true,
       "proneChance": 10,
-      "attackRange": 0
+      "attackRange": 0,
+      "extendedDesc": ""
     },
     {
       "name": "Catacombs Rapidpunch Staff",
@@ -126129,9 +126366,8 @@
       "stats": {
         "mitigation": 15,
         "defense": 4,
-        "lightningBoostPercent": 5,
-        "lightningResist": 75,
-        "accuracy": 0
+        "acidBoostPercent": 5,
+        "acidResist": 75
       },
       "randomStats": {},
       "type": "mace",
