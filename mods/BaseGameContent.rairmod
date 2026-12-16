@@ -79292,7 +79292,7 @@
       "_id": "01916bde-d3c7-7cc5-812d-ec04b80af97c"
     },
     {
-      "name": "Regen Amulet (Basic)",
+      "name": "Regen Amulet (Lesser)",
       "stats": {
         "mpregen": 2,
         "hpregen": 2,
@@ -79320,7 +79320,7 @@
       "sprite": 318,
       "desc": "an glowing amulet set with a medium red gem",
       "maxUpgrades": 1,
-      "value": 5000,
+      "value": 1250,
       "requirements": {
         "level": 20
       },
@@ -79330,7 +79330,7 @@
       "_id": "01916bde-d3c7-7cc5-812d-faa7f75ac5f8"
     },
     {
-      "name": "Regen Amulet (Lesser)",
+      "name": "Regen Amulet (Basic)",
       "stats": {
         "mpregen": 10,
         "hpregen": 10,
@@ -79339,7 +79339,7 @@
       "sprite": 318,
       "desc": "an glowing amulet set with a large red gem",
       "maxUpgrades": 1,
-      "value": 1250,
+      "value": 5000,
       "requirements": {
         "level": 30
       },
@@ -96696,7 +96696,7 @@
       },
       "sprite": 267,
       "desc": "a simple gold ring, set with a medium-sized blue gem resembling a shield",
-      "value": 1500,
+      "value": 750,
       "requirements": {
         "level": 20
       },
@@ -96712,7 +96712,7 @@
       },
       "sprite": 267,
       "desc": "a simple gold ring, set with a large-sized blue gem resembling a shield",
-      "value": 750,
+      "value": 1500,
       "requirements": {
         "level": 30
       },
@@ -96744,7 +96744,7 @@
       },
       "sprite": 240,
       "desc": "a simple gold ring, set with a medium-sized green gem resembling a sword",
-      "value": 1500,
+      "value": 750,
       "requirements": {
         "level": 20
       },
@@ -96760,7 +96760,7 @@
       },
       "sprite": 240,
       "desc": "a simple gold ring, set with a large-sized green gem resembling a sword",
-      "value": 750,
+      "value": 1500,
       "requirements": {
         "level": 30
       },
@@ -138485,8 +138485,8 @@
     },
     {
       "recipeType": "gemcrafting",
-      "item": "Regen Amulet (Basic)",
-      "name": "Basic Regenerative Amulet",
+      "item": "Regen Amulet (Lesser)",
+      "name": "Lesser Regenerative Amulet",
       "category": "Jewelcrafting",
       "skillGained": 2,
       "maxSkillForGains": 10,
@@ -138672,8 +138672,8 @@
     },
     {
       "recipeType": "gemcrafting",
-      "item": "Regen Amulet (Lesser)",
-      "name": "Lesser Regenerative Amulet",
+      "item": "Regen Amulet (Basic)",
+      "name": "Basic Regenerative Amulet",
       "category": "Jewelcrafting",
       "skillGained": 2,
       "maxSkillForGains": 18,
