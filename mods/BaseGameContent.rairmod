@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1797598619751,
+    "savedAt": 1797598772268,
     "dependencies": []
   },
   "npcs": [
@@ -60542,7 +60542,7 @@
       },
       "level": 35,
       "skillLevels": 15,
-      "skillOnKill": 1,
+      "skillOnKill": 25,
       "otherStats": {
         "stealth": 35
       },
@@ -60673,7 +60673,8 @@
         "wand": 71610
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199ab4f-b1f2-7bbf-a1e8-1d23905d7711",
@@ -60703,7 +60704,7 @@
       },
       "level": 40,
       "skillLevels": 17,
-      "skillOnKill": 1,
+      "skillOnKill": 35,
       "otherStats": {
         "stealth": 40
       },
@@ -60834,7 +60835,8 @@
         "wand": 172043
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199ab50-6192-7bbf-a1ec-4d59167f655f",
@@ -60864,7 +60866,7 @@
       },
       "level": 45,
       "skillLevels": 19,
-      "skillOnKill": 1,
+      "skillOnKill": 45,
       "otherStats": {
         "stealth": 45
       },
@@ -60995,7 +60997,8 @@
         "wand": 413335
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199ab52-4724-7bbf-a1f2-9b3a16ffb1b4",
@@ -61025,7 +61028,7 @@
       },
       "level": 35,
       "skillLevels": 15,
-      "skillOnKill": 1,
+      "skillOnKill": 25,
       "otherStats": {},
       "hp": {
         "min": 262500,
@@ -61175,7 +61178,8 @@
         "wand": 71610
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199ab55-1ab5-7bbf-a1fd-12ed1c18c17b",
@@ -61205,7 +61209,7 @@
       },
       "level": 40,
       "skillLevels": 17,
-      "skillOnKill": 1,
+      "skillOnKill": 35,
       "otherStats": {},
       "hp": {
         "min": 472500,
@@ -61355,7 +61359,8 @@
         "wand": 172043
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199ab56-bc16-7bbf-a207-9c45c9ab2adf",
@@ -61385,7 +61390,7 @@
       },
       "level": 45,
       "skillLevels": 19,
-      "skillOnKill": 1,
+      "skillOnKill": 45,
       "otherStats": {},
       "hp": {
         "min": 853125,
@@ -61535,7 +61540,8 @@
         "wand": 413335
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199ab58-9600-7bbf-a20b-caa09d6cf355",
@@ -61565,7 +61571,7 @@
       },
       "level": 35,
       "skillLevels": 15,
-      "skillOnKill": 1,
+      "skillOnKill": 25,
       "otherStats": {
         "defense": 20,
         "armorClass": 15
@@ -61727,7 +61733,8 @@
         "wand": 71610
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199ab61-f7fd-7bbf-a224-f4ec59863245",
@@ -61757,7 +61764,7 @@
       },
       "level": 40,
       "skillLevels": 17,
-      "skillOnKill": 1,
+      "skillOnKill": 35,
       "otherStats": {
         "defense": 30,
         "armorClass": 20
@@ -61927,7 +61934,8 @@
         "wand": 172043
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199ab62-5a39-7bbf-a229-273e9cd899f9",
@@ -61957,7 +61965,7 @@
       },
       "level": 40,
       "skillLevels": 19,
-      "skillOnKill": 1,
+      "skillOnKill": 45,
       "otherStats": {
         "defense": 40,
         "armorClass": 25
@@ -62127,7 +62135,8 @@
         "wand": 413335
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199ab62-f5da-7bbf-a22d-57e2e212fcd1",
@@ -62157,7 +62166,7 @@
       },
       "level": 35,
       "skillLevels": 15,
-      "skillOnKill": 1,
+      "skillOnKill": 125,
       "otherStats": {
         "offense": 25,
         "defense": 25,
@@ -62350,7 +62359,8 @@
         "wand": 71610
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199ab66-3d3a-7bbf-a231-834d0e3838fa",
@@ -62380,7 +62390,7 @@
       },
       "level": 40,
       "skillLevels": 18,
-      "skillOnKill": 1,
+      "skillOnKill": 235,
       "otherStats": {
         "armorClass": 30,
         "defense": 30,
@@ -62590,7 +62600,8 @@
         "wand": 266667
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199ab68-161a-7bbf-a237-ccc8252b9929",
@@ -62620,7 +62631,7 @@
       },
       "level": 45,
       "skillLevels": 21,
-      "skillOnKill": 1,
+      "skillOnKill": 345,
       "otherStats": {
         "armorClass": 35,
         "defense": 35,
@@ -62861,7 +62872,8 @@
         "wand": 993037
       },
       "summonSkillModifiers": {},
-      "summonStatModifiers": {}
+      "summonStatModifiers": {},
+      "forceAI": ""
     },
     {
       "_id": "0199c609-1160-7440-89c7-8a88ba3d2960",
