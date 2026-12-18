@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1797436873876,
+    "savedAt": 1797598619751,
     "dependencies": []
   },
   "npcs": [
@@ -10327,7 +10327,7 @@
       "name": "orc caster",
       "hostility": "Always",
       "allegiance": "Enemy",
-      "monsterClass": "Beast",
+      "monsterClass": "Humanoid",
       "baseClass": "Mage",
       "affiliation": "",
       "alignment": "evil",
@@ -10387,8 +10387,8 @@
       "skillOnKill": 30,
       "otherStats": {},
       "hp": {
-        "min": 2932,
-        "max": 3314
+        "min": 1955,
+        "max": 2210
       },
       "mp": {
         "min": 4600,
@@ -10399,8 +10399,8 @@
         "max": 8510
       },
       "gold": {
-        "min": 690,
-        "max": 1035
+        "min": 1380,
+        "max": 2070
       },
       "monsterGroup": "Goblin",
       "avoidWater": false,
