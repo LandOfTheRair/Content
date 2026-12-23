@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1797598772268,
+    "savedAt": 1798004670370,
     "dependencies": []
   },
   "npcs": [
@@ -2360004,25 +2360004,94 @@
       }
     },
     {
+      "_id": "01917b1d-e2ee-7229-ab53-e271301f5f93",
+      "_hasSpell": false,
+      "_hasTrait": false,
       "_hasEffect": true,
+      "_hasMacro": false,
+      "_isNPCOnly": false,
       "name": "Stunned",
       "_gameId": "Stunned",
       "all": {
         "desc": "You are stunned.",
         "icon": "knockout",
-        "color": "#990"
+        "color": "#990",
+        "bgColor": ""
       },
       "effect": {
-        "tooltip": {},
+        "tooltip": {
+          "name": "",
+          "color": "",
+          "bgColor": "",
+          "desc": ""
+        },
         "effect": {
           "type": "debuff",
           "duration": 5,
+          "durationScaleStat": "int",
+          "durationScaleValue": 100,
           "extra": {
-            "unique": true
+            "potency": 0,
+            "canRemove": false,
+            "unique": true,
+            "doesTick": false,
+            "persistThroughDeath": false,
+            "canOverlapUniqueIfEquipped": false,
+            "charges": 0,
+            "statChanges": {},
+            "spriteChange": -1
           }
+        },
+        "effectMeta": {
+          "castMessage": "",
+          "applyMessage": "",
+          "unapplyMessage": "",
+          "recentlyRef": "RecentlyStunned"
         }
       },
-      "_id": "01917b1d-e2ee-7229-ab53-e271301f5f93"
+      "macro": {
+        "name": "",
+        "macro": "",
+        "color": "",
+        "bgColor": "",
+        "key": "",
+        "tooltipDesc": "",
+        "isDefault": false
+      },
+      "spell": {
+        "spellName": "",
+        "maxSkillForGain": 0,
+        "mpCost": 0,
+        "castTime": 0,
+        "cooldown": 0,
+        "potencyMultiplier": 1,
+        "bonusRollsMin": 0,
+        "bonusRollsMax": 0,
+        "willSaveThreshold": 0,
+        "willSavePercent": 0,
+        "skillMultiplierChanges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "spellMeta": {
+          "bonusAgro": 0,
+          "creatureSummoned": [],
+          "fizzledBy": []
+        }
+      },
+      "trait": {
+        "name": "",
+        "desc": "",
+        "borderColor": "",
+        "iconBgColor": "",
+        "iconColor": "",
+        "spellGiven": "",
+        "isAncient": false,
+        "valuePerTier": 0,
+        "statsGiven": {}
+      }
     },
     {
       "_hasEffect": true,
@@ -2362585,17 +2362654,88 @@
       "_id": "01917b23-970d-7552-a13c-9d3c0f51e8c9"
     },
     {
+      "_id": "01917b23-9861-7552-a13c-a506df1b9f38",
+      "_hasSpell": false,
       "_hasTrait": true,
+      "_hasEffect": false,
+      "_hasMacro": false,
+      "_isNPCOnly": false,
       "name": "Sweet Tooth",
       "_gameId": "SweetTooth",
       "all": {
-        "desc": "All food boosts your HP and MP regen by +$5$%.",
-        "icon": "candy-canes"
+        "desc": "All food boosts your HP and MP regen by +$5$.",
+        "icon": "candy-canes",
+        "color": "",
+        "bgColor": ""
+      },
+      "effect": {
+        "tooltip": {
+          "name": "",
+          "color": "",
+          "bgColor": "",
+          "desc": ""
+        },
+        "effect": {
+          "duration": 0,
+          "durationScaleStat": "int",
+          "durationScaleValue": 100,
+          "extra": {
+            "potency": 0,
+            "canRemove": false,
+            "unique": true,
+            "doesTick": false,
+            "persistThroughDeath": false,
+            "canOverlapUniqueIfEquipped": false,
+            "charges": 0,
+            "statChanges": {},
+            "spriteChange": -1
+          }
+        },
+        "effectMeta": {}
+      },
+      "macro": {
+        "name": "",
+        "macro": "",
+        "color": "",
+        "bgColor": "",
+        "key": "",
+        "tooltipDesc": "",
+        "isDefault": false
+      },
+      "spell": {
+        "spellName": "",
+        "maxSkillForGain": 0,
+        "mpCost": 0,
+        "castTime": 0,
+        "cooldown": 0,
+        "potencyMultiplier": 1,
+        "bonusRollsMin": 0,
+        "bonusRollsMax": 0,
+        "willSaveThreshold": 0,
+        "willSavePercent": 0,
+        "skillMultiplierChanges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "spellMeta": {
+          "bonusAgro": 0,
+          "creatureSummoned": [],
+          "fizzledBy": []
+        }
       },
       "trait": {
-        "valuePerTier": 5
-      },
-      "_id": "01917b23-9861-7552-a13c-a506df1b9f38"
+        "name": "",
+        "desc": "",
+        "borderColor": "",
+        "iconBgColor": "",
+        "iconColor": "",
+        "spellGiven": "",
+        "isAncient": false,
+        "valuePerTier": 5,
+        "statsGiven": {}
+      }
     },
     {
       "_hasTrait": true,
@@ -2363188,17 +2363328,88 @@
       "_id": "01917b23-ba8d-7552-a13d-629e9fd8467b"
     },
     {
+      "_id": "01917b23-bbe9-7552-a13d-6f5215647832",
+      "_hasSpell": false,
       "_hasTrait": true,
+      "_hasEffect": false,
+      "_hasMacro": false,
+      "_isNPCOnly": false,
       "name": "Missile Barrage",
       "_gameId": "MissileBarrage",
       "all": {
-        "desc": "Shoot 2 more magic missiles when attacking.",
-        "icon": "missile-swarm"
+        "desc": "Shoot +$2$ more magic missiles when attacking.",
+        "icon": "missile-swarm",
+        "color": "",
+        "bgColor": ""
+      },
+      "effect": {
+        "tooltip": {
+          "name": "",
+          "color": "",
+          "bgColor": "",
+          "desc": ""
+        },
+        "effect": {
+          "duration": 0,
+          "durationScaleStat": "int",
+          "durationScaleValue": 100,
+          "extra": {
+            "potency": 0,
+            "canRemove": false,
+            "unique": true,
+            "doesTick": false,
+            "persistThroughDeath": false,
+            "canOverlapUniqueIfEquipped": false,
+            "charges": 0,
+            "statChanges": {},
+            "spriteChange": -1
+          }
+        },
+        "effectMeta": {}
+      },
+      "macro": {
+        "name": "",
+        "macro": "",
+        "color": "",
+        "bgColor": "",
+        "key": "",
+        "tooltipDesc": "",
+        "isDefault": false
+      },
+      "spell": {
+        "spellName": "",
+        "maxSkillForGain": 0,
+        "mpCost": 0,
+        "castTime": 0,
+        "cooldown": 0,
+        "potencyMultiplier": 1,
+        "bonusRollsMin": 0,
+        "bonusRollsMax": 0,
+        "willSaveThreshold": 0,
+        "willSavePercent": 0,
+        "skillMultiplierChanges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "spellMeta": {
+          "bonusAgro": 0,
+          "creatureSummoned": [],
+          "fizzledBy": []
+        }
       },
       "trait": {
-        "valuePerTier": 2
-      },
-      "_id": "01917b23-bbe9-7552-a13d-6f5215647832"
+        "name": "",
+        "desc": "",
+        "borderColor": "",
+        "iconBgColor": "",
+        "iconColor": "",
+        "spellGiven": "",
+        "isAncient": false,
+        "valuePerTier": 2,
+        "statsGiven": {}
+      }
     },
     {
       "_hasTrait": true,
@@ -2363227,17 +2363438,88 @@
       "_id": "01917b23-be9f-7552-a13d-7d376c869b48"
     },
     {
+      "_id": "01917b23-bff6-7552-a13d-86e5d50dd9a1",
+      "_hasSpell": false,
       "_hasTrait": true,
+      "_hasEffect": false,
+      "_hasMacro": false,
+      "_isNPCOnly": false,
       "name": "Concussive Bolt",
       "_gameId": "ConcussiveBolt",
       "all": {
-        "desc": "Magic Bolt has a +$4$% chance of stunning.",
-        "icon": "burning-dot"
+        "desc": "Magic Bolt has a +$3$% chance of stunning.",
+        "icon": "burning-dot",
+        "color": "",
+        "bgColor": ""
+      },
+      "effect": {
+        "tooltip": {
+          "name": "",
+          "color": "",
+          "bgColor": "",
+          "desc": ""
+        },
+        "effect": {
+          "duration": 0,
+          "durationScaleStat": "int",
+          "durationScaleValue": 100,
+          "extra": {
+            "potency": 0,
+            "canRemove": false,
+            "unique": true,
+            "doesTick": false,
+            "persistThroughDeath": false,
+            "canOverlapUniqueIfEquipped": false,
+            "charges": 0,
+            "statChanges": {},
+            "spriteChange": -1
+          }
+        },
+        "effectMeta": {}
+      },
+      "macro": {
+        "name": "",
+        "macro": "",
+        "color": "",
+        "bgColor": "",
+        "key": "",
+        "tooltipDesc": "",
+        "isDefault": false
+      },
+      "spell": {
+        "spellName": "",
+        "maxSkillForGain": 0,
+        "mpCost": 0,
+        "castTime": 0,
+        "cooldown": 0,
+        "potencyMultiplier": 1,
+        "bonusRollsMin": 0,
+        "bonusRollsMax": 0,
+        "willSaveThreshold": 0,
+        "willSavePercent": 0,
+        "skillMultiplierChanges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "spellMeta": {
+          "bonusAgro": 0,
+          "creatureSummoned": [],
+          "fizzledBy": []
+        }
       },
       "trait": {
-        "valuePerTier": 3
-      },
-      "_id": "01917b23-bff6-7552-a13d-86e5d50dd9a1"
+        "name": "",
+        "desc": "",
+        "borderColor": "",
+        "iconBgColor": "",
+        "iconColor": "",
+        "spellGiven": "",
+        "isAncient": false,
+        "valuePerTier": 3,
+        "statsGiven": {}
+      }
     },
     {
       "_id": "01917b23-c17e-7552-a13d-8e36587190bf",
@@ -2363547,17 +2363829,88 @@
       "_id": "01917b23-d92a-7552-a13e-1771d9cbff31"
     },
     {
+      "_id": "01917b23-da7d-7552-a13e-1de95e3d0d56",
+      "_hasSpell": false,
       "_hasTrait": true,
+      "_hasEffect": false,
+      "_hasMacro": false,
+      "_isNPCOnly": false,
       "name": "Improved Steal",
       "_gameId": "ImprovedSteal",
       "all": {
-        "desc": "Increase the chance of a successful steal by +$20$%.",
-        "icon": "take-my-money"
+        "desc": "Increase the steal roll by +$20$ when trying to steal from an opponent.",
+        "icon": "take-my-money",
+        "color": "",
+        "bgColor": ""
+      },
+      "effect": {
+        "tooltip": {
+          "name": "",
+          "color": "",
+          "bgColor": "",
+          "desc": ""
+        },
+        "effect": {
+          "duration": 0,
+          "durationScaleStat": "int",
+          "durationScaleValue": 100,
+          "extra": {
+            "potency": 0,
+            "canRemove": false,
+            "unique": true,
+            "doesTick": false,
+            "persistThroughDeath": false,
+            "canOverlapUniqueIfEquipped": false,
+            "charges": 0,
+            "statChanges": {},
+            "spriteChange": -1
+          }
+        },
+        "effectMeta": {}
+      },
+      "macro": {
+        "name": "",
+        "macro": "",
+        "color": "",
+        "bgColor": "",
+        "key": "",
+        "tooltipDesc": "",
+        "isDefault": false
+      },
+      "spell": {
+        "spellName": "",
+        "maxSkillForGain": 0,
+        "mpCost": 0,
+        "castTime": 0,
+        "cooldown": 0,
+        "potencyMultiplier": 1,
+        "bonusRollsMin": 0,
+        "bonusRollsMax": 0,
+        "willSaveThreshold": 0,
+        "willSavePercent": 0,
+        "skillMultiplierChanges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "spellMeta": {
+          "bonusAgro": 0,
+          "creatureSummoned": [],
+          "fizzledBy": []
+        }
       },
       "trait": {
-        "valuePerTier": 20
-      },
-      "_id": "01917b23-da7d-7552-a13e-1de95e3d0d56"
+        "name": "",
+        "desc": "",
+        "borderColor": "",
+        "iconBgColor": "",
+        "iconColor": "",
+        "spellGiven": "",
+        "isAncient": false,
+        "valuePerTier": 20,
+        "statsGiven": {}
+      }
     },
     {
       "_hasTrait": true,
@@ -2363573,17 +2363926,88 @@
       "_id": "01917b23-dbce-7552-a13e-24ef51596066"
     },
     {
+      "_id": "01917b23-dd5c-7552-a13e-2afe5aec07cc",
+      "_hasSpell": false,
       "_hasTrait": true,
+      "_hasEffect": false,
+      "_hasMacro": false,
+      "_isNPCOnly": false,
       "name": "Nimble Fingers",
       "_gameId": "NimbleFingers",
       "all": {
-        "desc": "Increase the chance of a successful steal by +$5$%, and increases the amount of gold you take per steal.",
-        "icon": "take-my-money"
+        "desc": "Increase the steal roll by +$5$ when trying to steal from an opponent. and increases the amount of gold you take per steal.",
+        "icon": "take-my-money",
+        "color": "",
+        "bgColor": ""
+      },
+      "effect": {
+        "tooltip": {
+          "name": "",
+          "color": "",
+          "bgColor": "",
+          "desc": ""
+        },
+        "effect": {
+          "duration": 0,
+          "durationScaleStat": "int",
+          "durationScaleValue": 100,
+          "extra": {
+            "potency": 0,
+            "canRemove": false,
+            "unique": true,
+            "doesTick": false,
+            "persistThroughDeath": false,
+            "canOverlapUniqueIfEquipped": false,
+            "charges": 0,
+            "statChanges": {},
+            "spriteChange": -1
+          }
+        },
+        "effectMeta": {}
+      },
+      "macro": {
+        "name": "",
+        "macro": "",
+        "color": "",
+        "bgColor": "",
+        "key": "",
+        "tooltipDesc": "",
+        "isDefault": false
+      },
+      "spell": {
+        "spellName": "",
+        "maxSkillForGain": 0,
+        "mpCost": 0,
+        "castTime": 0,
+        "cooldown": 0,
+        "potencyMultiplier": 1,
+        "bonusRollsMin": 0,
+        "bonusRollsMax": 0,
+        "willSaveThreshold": 0,
+        "willSavePercent": 0,
+        "skillMultiplierChanges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "spellMeta": {
+          "bonusAgro": 0,
+          "creatureSummoned": [],
+          "fizzledBy": []
+        }
       },
       "trait": {
-        "valuePerTier": 5
-      },
-      "_id": "01917b23-dd5c-7552-a13e-2afe5aec07cc"
+        "name": "",
+        "desc": "",
+        "borderColor": "",
+        "iconBgColor": "",
+        "iconColor": "",
+        "spellGiven": "",
+        "isAncient": false,
+        "valuePerTier": 5,
+        "statsGiven": {}
+      }
     },
     {
       "_hasTrait": true,
@@ -2363842,17 +2364266,88 @@
       "_id": "01917b23-f904-7552-a13e-cf49db677abc"
     },
     {
+      "_id": "01917b23-fa5e-7552-a13e-d1376e2cab80",
+      "_hasSpell": false,
       "_hasTrait": true,
+      "_hasEffect": false,
+      "_hasMacro": false,
+      "_isNPCOnly": false,
       "name": "Strong Shots",
       "_gameId": "StrongShots",
       "all": {
-        "desc": "Increase the damage of your arrows by +$1$ tier.",
-        "icon": "middle-arrow"
+        "desc": "Increase the offense roll of your arrows by +$5$.",
+        "icon": "middle-arrow",
+        "color": "",
+        "bgColor": ""
+      },
+      "effect": {
+        "tooltip": {
+          "name": "",
+          "color": "",
+          "bgColor": "",
+          "desc": ""
+        },
+        "effect": {
+          "duration": 0,
+          "durationScaleStat": "int",
+          "durationScaleValue": 100,
+          "extra": {
+            "potency": 0,
+            "canRemove": false,
+            "unique": true,
+            "doesTick": false,
+            "persistThroughDeath": false,
+            "canOverlapUniqueIfEquipped": false,
+            "charges": 0,
+            "statChanges": {},
+            "spriteChange": -1
+          }
+        },
+        "effectMeta": {}
+      },
+      "macro": {
+        "name": "",
+        "macro": "",
+        "color": "",
+        "bgColor": "",
+        "key": "",
+        "tooltipDesc": "",
+        "isDefault": false
+      },
+      "spell": {
+        "spellName": "",
+        "maxSkillForGain": 0,
+        "mpCost": 0,
+        "castTime": 0,
+        "cooldown": 0,
+        "potencyMultiplier": 1,
+        "bonusRollsMin": 0,
+        "bonusRollsMax": 0,
+        "willSaveThreshold": 0,
+        "willSavePercent": 0,
+        "skillMultiplierChanges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "spellMeta": {
+          "bonusAgro": 0,
+          "creatureSummoned": [],
+          "fizzledBy": []
+        }
       },
       "trait": {
-        "valuePerTier": 5
-      },
-      "_id": "01917b23-fa5e-7552-a13e-d1376e2cab80"
+        "name": "",
+        "desc": "",
+        "borderColor": "",
+        "iconBgColor": "",
+        "iconColor": "",
+        "spellGiven": "",
+        "isAncient": false,
+        "valuePerTier": 5,
+        "statsGiven": {}
+      }
     },
     {
       "_hasTrait": true,
@@ -2369487,7 +2369982,7 @@
       "name": "Afflict",
       "_gameId": "Afflict",
       "all": {
-        "desc": "Inflict necrotic damage on a single target. Cost: 10 MP.",
+        "desc": "Inflict necrotic damage on a single target. Cost: 5 MP.",
         "icon": "bolas",
         "color": "#bd5900",
         "bgColor": ""
@@ -2369603,10 +2370098,11 @@
       "_hasTrait": true,
       "_hasEffect": false,
       "_hasMacro": true,
+      "_isNPCOnly": false,
       "name": "MagicMissile",
       "_gameId": "MagicMissile",
       "all": {
-        "desc": "Inflict energy damage on a single target. Cost: 5 MP.",
+        "desc": "Inflict energy damage on a single target. Cost: 10 MP.",
         "icon": "missile-swarm",
         "color": "#a0a",
         "bgColor": ""
@@ -2369620,6 +2370116,8 @@
         },
         "effect": {
           "duration": 0,
+          "durationScaleStat": "int",
+          "durationScaleValue": 100,
           "extra": {
             "potency": 0,
             "canRemove": false,
@@ -2369628,7 +2370126,8 @@
             "persistThroughDeath": false,
             "canOverlapUniqueIfEquipped": false,
             "charges": 0,
-            "statChanges": {}
+            "statChanges": {},
+            "spriteChange": -1
           }
         },
         "effectMeta": {}
@@ -2369696,7 +2370195,9 @@
           "doesAttack": true,
           "casterAttackMessage": "You fling magic missiles at %0!",
           "casterSfx": "combat-hit-spell",
-          "targetAttackMessage": "%0 hit you with magic missiles!"
+          "targetAttackMessage": "%0 hit you with magic missiles!",
+          "casterMessage": "",
+          "targetMessage": ""
         },
         "damageClass": "energy"
       },
@@ -2380921,7 +2381422,7 @@
       "name": "LavaBreathing",
       "_gameId": "LavaBreathing",
       "all": {
-        "desc": "Don't drown when running out of stamina in water. Cost: 25 MP",
+        "desc": "Don't drown when running out of stamina in lava. Cost: 25 MP",
         "icon": "drowning",
         "color": "#aa2c00",
         "bgColor": ""
@@ -2380993,7 +2381494,11 @@
           "noReflect": true,
           "noHostileTarget": true,
           "doesOvertime": true,
-          "linkedEffectName": "LavaBreathing"
+          "linkedEffectName": "LavaBreathing",
+          "casterMessage": "",
+          "casterAttackMessage": "",
+          "targetMessage": "",
+          "targetAttackMessage": ""
         }
       },
       "trait": {
@@ -2382590,7 +2383095,7 @@
       "name": "Pooled Berserk",
       "_gameId": "PooledBerserk",
       "all": {
-        "desc": "Increase your maximum Rage by +$50$ while berserked.",
+        "desc": "Increase your maximum Rage by +$100$ while berserked.",
         "icon": "bubbles",
         "color": "",
         "bgColor": ""
@@ -2383207,7 +2383712,7 @@
       "name": "BarbaricStrength",
       "_gameId": "BarbaricStrength",
       "all": {
-        "desc": "Boost your partys STR and CON. Cost: 50 Rage.",
+        "desc": "Boost your partys STR and CON. Cost: 100 Rage.",
         "icon": "revolt",
         "color": "#005f9b",
         "bgColor": "",
@@ -2383283,7 +2383788,11 @@
           "linkedEffectName": "BarbaricStrength",
           "targetsParty": true,
           "aoe": false,
-          "useSkillAsPotency": true
+          "useSkillAsPotency": true,
+          "casterMessage": "",
+          "casterAttackMessage": "",
+          "targetMessage": "",
+          "targetAttackMessage": ""
         }
       },
       "trait": {
@@ -2388567,7 +2389076,7 @@
       "spell": {
         "spellName": "",
         "maxSkillForGain": 0,
-        "mpCost": 0,
+        "mpCost": 50,
         "castTime": 0,
         "cooldown": 0,
         "potencyMultiplier": 1,
