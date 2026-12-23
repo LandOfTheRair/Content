@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1798005070866,
+    "savedAt": 1798005640385,
     "dependencies": []
   },
   "npcs": [
@@ -2383501,7 +2383501,7 @@
         "iconColor": "",
         "spellGiven": "",
         "isAncient": false,
-        "valuePerTier": null,
+        "valuePerTier": 1,
         "statsGiven": {}
       }
     },
