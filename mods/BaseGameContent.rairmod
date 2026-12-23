@@ -2369905,6 +2369905,7 @@
           }
         },
         "effectMeta": {
+          "effectRef": "Fear",
           "recentlyRef": "RecentlyFeared",
           "castSfx": "spell-debuff-magical",
           "applySfx": "spell-debuff-magical",
