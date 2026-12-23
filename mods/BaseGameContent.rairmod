@@ -2376510,7 +2376510,7 @@
           }
         },
         "effectMeta": {
-          "unapplyMesage": "Your insatiable hunger for the arcane is satiated.",
+          "unapplyMessage": "Your insatiable hunger for the arcane is satiated.",
           "applyMessage": "You hunger for the arcane energies around you!",
           "effectRef": "ArcaneHunger"
         }
@@ -2376693,10 +2376693,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "You feel your experiences not taking hold.",
-          "unapplyMesage": "Your experiences will now fully take hold!",
+          "unapplyMessage": "Your experiences will now fully take hold!",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2376796,10 +2376795,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "You feel less acute.",
-          "unapplyMesage": "Your skill acuteness has returned!",
+          "unapplyMessage": "Your skill acuteness has returned!",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2376897,10 +2376895,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "You feel sluggish.",
-          "unapplyMesage": "You no longer feel sluggish!",
+          "unapplyMessage": "You no longer feel sluggish!",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2377000,10 +2376997,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "You feel weak.",
-          "unapplyMesage": "You feel strong again!",
+          "unapplyMessage": "You feel strong again!",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2377101,10 +2377097,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "You feel sloppy.",
-          "unapplyMesage": "You no longer feel sloppy!",
+          "unapplyMessage": "You no longer feel sloppy!",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2377202,10 +2377197,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "You feel more stupider.",
-          "unapplyMesage": "You feel intelligent again!",
+          "unapplyMessage": "You feel intelligent again!",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2377305,10 +2377299,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "You feel less wise.",
-          "unapplyMesage": "You feel as wise as an owl!",
+          "unapplyMessage": "You feel as wise as an owl!",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2377408,10 +2377401,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "You feel susceptible.",
-          "unapplyMesage": "You no longer feel susceptible to anything!",
+          "unapplyMessage": "You no longer feel susceptible to anything!",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2380273,7 +2380265,7 @@
         "effectMeta": {
           "castMessage": "",
           "applyMessage": "You feel wise beyond your capabilities!",
-          "unapplyMesage": "Your wisdom of light fades.",
+          "unapplyMessage": "Your wisdom of light fades.",
           "castSfx": "spell-buff-magical"
         }
       },
@@ -2380365,7 +2380357,7 @@
         "effectMeta": {
           "castMessage": "",
           "applyMessage": "You feel intelligent beyond your capabilities!",
-          "unapplyMesage": "Your intelligence of power fades.",
+          "unapplyMessage": "Your intelligence of power fades.",
           "castSfx": "spell-buff-magical"
         }
       },
@@ -2380457,7 +2380449,7 @@
         "effectMeta": {
           "castMessage": "",
           "applyMessage": "You feel strong beyond your capabilities!",
-          "unapplyMesage": "Your strength fades.",
+          "unapplyMessage": "Your strength fades.",
           "castSfx": "spell-buff-magical"
         }
       },
@@ -2380549,7 +2380541,7 @@
         "effectMeta": {
           "castMessage": "",
           "applyMessage": "You feel agile beyond your capabilities!",
-          "unapplyMesage": "Your agility fades.",
+          "unapplyMessage": "Your agility fades.",
           "castSfx": "spell-buff-magical"
         }
       },
@@ -2380641,7 +2380633,7 @@
         "effectMeta": {
           "castMessage": "",
           "applyMessage": "You feel resistant beyond your capabilities!",
-          "unapplyMesage": "Your resistance fades.",
+          "unapplyMessage": "Your resistance fades.",
           "castSfx": "spell-buff-magical"
         }
       },
@@ -2380733,7 +2380725,7 @@
         "effectMeta": {
           "castMessage": "",
           "applyMessage": "You feel dextrous beyond your capabilities!",
-          "unapplyMesage": "Your dexterity fades.",
+          "unapplyMessage": "Your dexterity fades.",
           "castSfx": "spell-buff-magical"
         }
       },
@@ -2380907,7 +2380899,7 @@
         "effectMeta": {
           "castMessage": "",
           "applyMessage": "You've acquired a strange garb!",
-          "unapplyMesage": "Your strange garb magically vanishes.",
+          "unapplyMessage": "Your strange garb magically vanishes.",
           "castSfx": "spell-buff-magical"
         }
       },
@@ -2380997,7 +2380989,7 @@
         "effectMeta": {
           "castMessage": "",
           "applyMessage": "You've acquired a strange garb!",
-          "unapplyMesage": "Your strange garb magically vanishes.",
+          "unapplyMessage": "Your strange garb magically vanishes.",
           "castSfx": "spell-buff-magical"
         }
       },
@@ -2381087,7 +2381079,7 @@
         "effectMeta": {
           "castMessage": "",
           "applyMessage": "You've acquired a strange garb!",
-          "unapplyMesage": "Your strange garb magically vanishes.",
+          "unapplyMessage": "Your strange garb magically vanishes.",
           "castSfx": "spell-buff-magical"
         }
       },
@@ -2381177,7 +2381169,7 @@
         "effectMeta": {
           "castMessage": "",
           "applyMessage": "You've acquired a strange garb!",
-          "unapplyMesage": "Your strange garb magically vanishes.",
+          "unapplyMessage": "Your strange garb magically vanishes.",
           "castSfx": "spell-buff-magical"
         }
       },
@@ -2381267,7 +2381259,7 @@
         "effectMeta": {
           "castMessage": "",
           "applyMessage": "You've acquired a strange garb!",
-          "unapplyMesage": "Your strange garb magically vanishes.",
+          "unapplyMessage": "Your strange garb magically vanishes.",
           "castSfx": "spell-buff-magical"
         }
       },
@@ -2386524,7 +2386516,6 @@
           "castMessage": "",
           "applyMessage": "",
           "unapplyMessage": "You're no longer covering your ally.",
-          "unapplyMesage": "",
           "effectRef": "Cover"
         }
       },
@@ -2388959,10 +2388950,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "Your regenerative capabilities slow down.",
-          "unapplyMesage": "You feel as wise as an owl!",
+          "unapplyMessage": "",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2390292,10 +2390282,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "You feel more threatening!",
-          "unapplyMesage": "You feel as wise as an owl!",
+          "unapplyMessage": "",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2390395,10 +2390384,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "You feel less capable of moving!",
-          "unapplyMesage": "You feel as wise as an owl!",
+          "unapplyMessage": "",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2390498,10 +2390486,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "Your defenses crumble!",
-          "unapplyMesage": "You feel as wise as an owl!",
+          "unapplyMessage": "",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2390601,10 +2390588,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "Your offenses crumble!",
-          "unapplyMesage": "You feel as wise as an owl!",
+          "unapplyMessage": "",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2390704,10 +2390690,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "Your accuracy weakens!",
-          "unapplyMesage": "You feel as wise as an owl!",
+          "unapplyMessage": "",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2390807,10 +2390792,9 @@
         "effectMeta": {
           "effectRef": null,
           "applyMessage": "You find it tough to hide!",
-          "unapplyMesage": "You feel as wise as an owl!",
+          "unapplyMessage": "",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
@@ -2391095,10 +2391079,9 @@
         "effectMeta": {
           "effectRef": "CurseDecay",
           "applyMessage": "You begin to decay!",
-          "unapplyMesage": "You feel as wise as an owl!",
+          "unapplyMessage": "",
           "applySfx": "spell-debuff-receive",
-          "castMessage": "",
-          "unapplyMessage": ""
+          "castMessage": ""
         }
       },
       "macro": {
