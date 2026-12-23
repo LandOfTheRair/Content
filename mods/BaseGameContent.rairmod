@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1798004670370,
+    "savedAt": 1798005070866,
     "dependencies": []
   },
   "npcs": [
@@ -2363935,7 +2363935,7 @@
       "name": "Nimble Fingers",
       "_gameId": "NimbleFingers",
       "all": {
-        "desc": "Increase the steal roll by +$5$ when trying to steal from an opponent. and increases the amount of gold you take per steal.",
+        "desc": "Increase the steal roll by +$5$ when trying to steal from an opponent and increases the amount of gold you take per steal.",
         "icon": "take-my-money",
         "color": "",
         "bgColor": ""
@@ -2364275,7 +2364275,7 @@
       "name": "Strong Shots",
       "_gameId": "StrongShots",
       "all": {
-        "desc": "Increase the offense roll of your arrows by +$5$.",
+        "desc": "Increase the power of your arrows by +$5$ damage rolls.",
         "icon": "middle-arrow",
         "color": "",
         "bgColor": ""
