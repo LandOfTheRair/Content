@@ -2328643,6 +2328643,9 @@
           "steelrose": {
             "maxListings": 25
           },
+          "smith": {
+            "baseCost": 100
+          },
           "hpdoc": {
             "levels": [
               0,
