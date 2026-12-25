@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1798005640385,
+    "savedAt": 1798215118424,
     "dependencies": []
   },
   "npcs": [
@@ -2374913,21 +2374913,66 @@
       "_id": "01917b2f-1d0f-7bbd-a9b8-607639a95bbf"
     },
     {
+      "_id": "01917b2f-1e74-7bbd-a9b8-690de3be963c",
       "_hasSpell": true,
       "_hasTrait": true,
       "_hasEffect": false,
       "_hasMacro": true,
+      "_isNPCOnly": false,
       "name": "Darkness",
       "_gameId": "Darkness",
       "all": {
         "desc": "Make it harder to see in a certain area. Cost: 15 MP",
         "icon": "dust-cloud",
-        "color": "#000"
+        "color": "#000",
+        "bgColor": ""
+      },
+      "effect": {
+        "tooltip": {
+          "name": "",
+          "color": "",
+          "bgColor": "",
+          "desc": ""
+        },
+        "effect": {
+          "duration": 0,
+          "durationScaleStat": "int",
+          "durationScaleValue": 100,
+          "extra": {
+            "potency": 0,
+            "canRemove": false,
+            "unique": true,
+            "doesTick": false,
+            "persistThroughDeath": false,
+            "canOverlapUniqueIfEquipped": false,
+            "charges": 0,
+            "statChanges": {},
+            "spriteChange": -1
+          }
+        },
+        "effectMeta": {}
+      },
+      "macro": {
+        "name": "",
+        "macro": "",
+        "color": "",
+        "bgColor": "",
+        "mode": "clickToTarget",
+        "key": "",
+        "tooltipDesc": "",
+        "isDefault": false
       },
       "spell": {
-        "damageClass": "physical",
-        "mpCost": 15,
+        "spellName": "",
         "maxSkillForGain": 15,
+        "mpCost": 15,
+        "castTime": 0,
+        "cooldown": 0,
+        "potencyMultiplier": 1,
+        "bonusRollsMin": 0,
+        "bonusRollsMax": 0,
+        "willSaveThreshold": 0,
+        "willSavePercent": 0,
         "skillMultiplierChanges": [
           [
             0,
@@ -2374959,19 +2375004,31 @@
           ]
         ],
         "spellMeta": {
+          "bonusAgro": 0,
+          "creatureSummoned": [],
+          "fizzledBy": [],
           "allowDirectional": true,
           "aoe": true,
-          "range": 1
-        }
+          "range": 1,
+          "casterMessage": "",
+          "casterAttackMessage": "",
+          "targetMessage": "",
+          "targetAttackMessage": "",
+          "aoeRangeTrait": "DarknessWiden"
+        },
+        "damageClass": "physical"
       },
       "trait": {
-        "borderColor": "#ccc"
-      },
-      "effect": {},
-      "macro": {
-        "mode": "clickToTarget"
-      },
-      "_id": "01917b2f-1e74-7bbd-a9b8-690de3be963c"
+        "name": "",
+        "desc": "",
+        "borderColor": "#ccc",
+        "iconBgColor": "",
+        "iconColor": "",
+        "spellGiven": "",
+        "isAncient": false,
+        "valuePerTier": 0,
+        "statsGiven": {}
+      }
     },
     {
       "_id": "01917b2f-1fd6-7bbd-a9b8-77917bcc62d1",
