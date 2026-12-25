@@ -105898,7 +105898,7 @@
       "requirements": {
         "level": 14,
         "skill": {
-          "name": "Wand",
+          "name": "wand",
           "level": 4
         }
       },
@@ -2366157,8 +2366157,7 @@
         "desc": "Resist some fire damage. Cost: 20 MP",
         "icon": "rosa-shield",
         "color": "#dc143c",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2366267,8 +2366266,7 @@
         "desc": "Resist some frost damage. Cost: 20 MP",
         "icon": "rosa-shield",
         "color": "#000080",
-        "bgColor": "",
-        "name": "Frost Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2366377,8 +2366375,7 @@
         "desc": "Resist some water damage. Cost: 20 MP",
         "icon": "rosa-shield",
         "color": "#208aec",
-        "bgColor": "",
-        "name": "Water Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2366487,8 +2366484,7 @@
         "desc": "Resist some necrotic, poison, and disease damage. Cost: 20 MP",
         "icon": "rosa-shield",
         "color": "#0a0",
-        "bgColor": "",
-        "name": "Necrotic Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2366596,8 +2366592,7 @@
         "desc": "Increased DEX and offensive capabilities. Cost: 100 MP",
         "icon": "three-friends",
         "color": "#00c",
-        "bgColor": "",
-        "name": "Aid"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2367298,8 +2367293,7 @@
         "desc": "Increased HP and AC. Cost: 100 MP",
         "icon": "bell-shield",
         "color": "#0a0",
-        "bgColor": "",
-        "name": "VitalEssence"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2367425,7 +2367419,7 @@
           "extra": {
             "potency": 0,
             "canRemove": true,
-            "unique": true,
+            "unique": "Aura",
             "doesTick": false,
             "persistThroughDeath": false,
             "canOverlapUniqueIfEquipped": false,
@@ -2367474,7 +2367468,6 @@
           "bonusAgro": 0,
           "creatureSummoned": [],
           "fizzledBy": [],
-          "unique": "Aura",
           "doesOvertime": true,
           "noHostileTarget": true,
           "staticPotency": true,
@@ -2367506,8 +2367499,7 @@
         "desc": "Automatically heal when your HP gets low. Cost: 100 MP",
         "icon": "self-love",
         "color": "#00c",
-        "bgColor": "",
-        "name": "Autoheal"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2383667,8 +2383659,7 @@
         "desc": "Boost your partys physical damage resistance. Cost: 100 Rage.",
         "icon": "fish-scales",
         "color": "#005f9b",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2383780,8 +2383771,7 @@
         "desc": "Boost your partys STR and CON. Cost: 100 Rage.",
         "icon": "revolt",
         "color": "#005f9b",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2383885,8 +2383875,7 @@
         "desc": "Gain an aura that drains health on every hit. Cost: 150 Rage.",
         "icon": "bleeding-eye",
         "color": "#005f9b",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2383991,8 +2383980,7 @@
         "desc": "Debuff nearby foes with a sonic DoT. Cost: 50 Rage.",
         "icon": "screaming",
         "color": "#ff0000",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2384110,8 +2384098,7 @@
         "desc": "Debuff nearby foes magical defenses. Cost: 100 Rage.",
         "icon": "despair",
         "color": "#ff0000",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2384213,8 +2384200,7 @@
         "desc": "Buff allies offensive capabilities and debuff enemies combat capabilities. Cost: 200 Rage.",
         "icon": "shouting",
         "color": "#3601a1",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2384316,8 +2384302,7 @@
         "desc": "Allied buff.",
         "icon": "shouting",
         "color": "#005f9b",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2384419,8 +2384404,7 @@
         "desc": "Enemy debuff.",
         "icon": "shouting",
         "color": "#005f9b",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2386556,8 +2386540,7 @@
         "desc": "Cover an ally, redirecting some of their damage taken to yourself.",
         "icon": "shield",
         "color": "#2b14dc",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2386657,8 +2386640,7 @@
         "desc": "Redirect +$5$% more damage when covering an ally.",
         "icon": "shield",
         "color": "",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2386755,8 +2386737,7 @@
         "desc": "Reduce your cover damage taken by +$10$%.",
         "icon": "shield",
         "color": "#000000",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2386853,8 +2386834,7 @@
         "desc": "Covered by an ally.",
         "icon": "shield",
         "color": "#ffffff",
-        "bgColor": "#2b14dc",
-        "name": "Flame Shield"
+        "bgColor": "#2b14dc"
       },
       "effect": {
         "tooltip": {
@@ -2388239,8 +2388219,7 @@
         "desc": "Create a healing essence that bounces around to the weakest player and heals them. Cost: 100 MP",
         "icon": "vibrating-ball",
         "color": "#00c",
-        "bgColor": "",
-        "name": "Autoheal"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2388798,8 +2388777,7 @@
         "desc": "Increases Perception. Cost: 100 MP",
         "icon": "eye-target",
         "color": "#0a0",
-        "bgColor": "",
-        "name": "VitalEssence"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2389194,8 +2389172,7 @@
         "desc": "Resist some lightning damage. Cost: 50 MP",
         "icon": "rosa-shield",
         "color": "#e7ff68",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
@@ -2389308,8 +2389285,7 @@
         "desc": "Resist some acid damage. Cost: 50 MP",
         "icon": "rosa-shield",
         "color": "#12ff00",
-        "bgColor": "",
-        "name": "Flame Shield"
+        "bgColor": ""
       },
       "effect": {
         "tooltip": {
