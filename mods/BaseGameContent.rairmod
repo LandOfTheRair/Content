@@ -2312690,7 +2312690,8 @@
                     ],
                     "item": {
                       "name": "Rylt Guard Key",
-                      "amount": 1
+                      "amount": 1,
+                      "exact": true
                     },
                     "checkPassActions": [
                       {
@@ -2312701,7 +2312702,8 @@
                         ],
                         "item": {
                           "name": "Rylt Guard Key",
-                          "amount": 1
+                          "amount": 1,
+                          "exact": true
                         }
                       },
                       {
@@ -2317582,7 +2317584,8 @@
                   "rightHand"
                 ],
                 "item": {
-                  "name": "Christmas Top Hat"
+                  "name": "Christmas Top Hat",
+                  "exact": true
                 },
                 "checkPassActions": [
                   {
@@ -2317602,7 +2317605,8 @@
                           "rightHand"
                         ],
                         "item": {
-                          "name": "Christmas Top Hat"
+                          "name": "Christmas Top Hat",
+                          "exact": true
                         }
                       },
                       {
@@ -2317659,7 +2317663,8 @@
                   "rightHand"
                 ],
                 "item": {
-                  "name": "Christmas Button Shield"
+                  "name": "Christmas Button Shield",
+                  "exact": true
                 },
                 "checkPassActions": [
                   {
@@ -2317679,7 +2317684,8 @@
                           "rightHand"
                         ],
                         "item": {
-                          "name": "Christmas Button Shield"
+                          "name": "Christmas Button Shield",
+                          "exact": true
                         }
                       },
                       {
@@ -2317736,7 +2317742,8 @@
                   "rightHand"
                 ],
                 "item": {
-                  "name": "Christmas Scarf"
+                  "name": "Christmas Scarf",
+                  "exact": true
                 },
                 "checkPassActions": [
                   {
@@ -2317756,7 +2317763,8 @@
                           "rightHand"
                         ],
                         "item": {
-                          "name": "Christmas Scarf"
+                          "name": "Christmas Scarf",
+                          "exact": true
                         }
                       },
                       {
@@ -2317813,7 +2317821,8 @@
                   "rightHand"
                 ],
                 "item": {
-                  "name": "Christmas Candy Staff"
+                  "name": "Christmas Candy Staff",
+                  "exact": true
                 },
                 "checkPassActions": [
                   {
@@ -2317833,7 +2317842,8 @@
                           "rightHand"
                         ],
                         "item": {
-                          "name": "Christmas Candy Staff"
+                          "name": "Christmas Candy Staff",
+                          "exact": true
                         }
                       },
                       {
@@ -2317890,7 +2317900,8 @@
                   "rightHand"
                 ],
                 "item": {
-                  "name": "Christmas Pipe"
+                  "name": "Christmas Pipe",
+                  "exact": true
                 },
                 "checkPassActions": [
                   {
@@ -2317910,7 +2317921,8 @@
                           "rightHand"
                         ],
                         "item": {
-                          "name": "Christmas Pipe"
+                          "name": "Christmas Pipe",
+                          "exact": true
                         }
                       },
                       {
