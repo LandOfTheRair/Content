@@ -2399938,5 +2399938,192 @@
         "killNPCs": []
       }
     }
+  ],
+  "mapScripts": [
+    {
+      "_id": "4266de02-fecd-460a-9fbe-ebc892e45297",
+      "name": "DedlaenMaze",
+      "chests": [],
+      "darkness": [
+        {
+          "x": 103,
+          "y": 184
+        },
+        {
+          "x": 104,
+          "y": 184
+        },
+        {
+          "x": 104,
+          "y": 183
+        },
+        {
+          "x": 105,
+          "y": 183
+        },
+        {
+          "x": 106,
+          "y": 183
+        },
+        {
+          "x": 107,
+          "y": 183
+        },
+        {
+          "x": 107,
+          "y": 182
+        },
+        {
+          "x": 108,
+          "y": 182
+        },
+        {
+          "x": 109,
+          "y": 182
+        },
+        {
+          "x": 109,
+          "y": 181
+        },
+        {
+          "x": 110,
+          "y": 181
+        },
+        {
+          "x": 111,
+          "y": 181
+        },
+        {
+          "x": 111,
+          "y": 180
+        },
+        {
+          "x": 112,
+          "y": 180
+        },
+        {
+          "x": 112,
+          "y": 179
+        },
+        {
+          "x": 113,
+          "y": 179
+        },
+        {
+          "x": 113,
+          "y": 178
+        }
+      ],
+      "events": [
+        {
+          "event": "on:swwalltile",
+          "actions": [
+            {
+              "type": "message",
+              "message": "You hear a clicking noise."
+            },
+            {
+              "type": "openDoors",
+              "doors": [
+                "Tile Door 1",
+                "Tile Door 2",
+                "Tile Door 3"
+              ]
+            }
+          ]
+        },
+        {
+          "event": "off:swwalltile",
+          "actions": [
+            {
+              "type": "closeDoors",
+              "doors": [
+                "Tile Door 1",
+                "Tile Door 2",
+                "Tile Door 3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "1faed087-c0a5-4a59-9425-958ce3fcb1d5",
+      "name": "Rylt Beneath Prison",
+      "chests": [
+        {
+          "interactable": "Chest 1",
+          "gold": 100000,
+          "items": [
+            "Ether Scale"
+          ]
+        }
+      ],
+      "darkness": [],
+      "events": []
+    },
+    {
+      "_id": "d373dc9f-d1b6-4824-99cf-05900fc396ef",
+      "name": "Rylt Cave Upstairs",
+      "chests": [
+        {
+          "interactable": "Chest 1",
+          "gold": 100000,
+          "items": [
+            "Ether Scale"
+          ]
+        }
+      ],
+      "darkness": [],
+      "events": []
+    },
+    {
+      "_id": "e2f95846-ef7f-4b05-87c5-cbd6fb0fc4dd",
+      "name": "Yzalt Basement",
+      "chests": [
+        {
+          "interactable": "Chest 1",
+          "items": [],
+          "randomItems": {
+            "count": 1,
+            "choices": [
+              "Steffen Offensive Sash",
+              "Yzalt Basic Sash",
+              "Heniz Agility Sash",
+              "Yzalt MagicResist Bracers",
+              "Heniz Dexterity Bracers",
+              "Yzalt Defensive Claws",
+              "Yzalt Combat Boots",
+              "Yzalt Combat Amulet",
+              "Yzalt Armor Ring",
+              "Steffen DamageResist Ring",
+              "Heniz Intelligence Ring",
+              "Heniz Battlemage Gloves",
+              "Steffen Strength Gloves",
+              "Steffen Mana Ring",
+              "Steffen Wisdom Amulet"
+            ]
+          }
+        }
+      ],
+      "darkness": [],
+      "events": []
+    },
+    {
+      "_id": "c39416ae-6a6d-4c8c-9f23-99a5ed7a1ee5",
+      "name": "Yzalt Below Madhouse",
+      "chests": [
+        {
+          "interactable": "Chest 1",
+          "gold": 100000,
+          "items": [
+            "Ether Scale",
+            "Ether Scale"
+          ]
+        }
+      ],
+      "darkness": [],
+      "events": []
+    }
   ]
 }

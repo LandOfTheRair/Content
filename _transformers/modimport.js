@@ -70,6 +70,10 @@ fs.readdirSync("mods").forEach((mod) => {
 fs.writeJSONSync(`${OUTPUT_DIR}/items.json`, joinedMod.items);
 fs.writeJSONSync(`${OUTPUT_DIR}/npcs.json`, joinedMod.npcs);
 fs.writeJSONSync(`${OUTPUT_DIR}/npc-scripts.json`, joinedMod.dialogs);
+fs.writeJSONSync(
+  `${OUTPUT_DIR}/map-scripts.json`,
+  joinedMod.mapScripts ?? []
+);
 fs.writeJSONSync(`${OUTPUT_DIR}/recipes.json`, joinedMod.recipes);
 fs.writeJSONSync(`${OUTPUT_DIR}/spawners.json`, joinedMod.spawners);
 fs.writeJSONSync(
