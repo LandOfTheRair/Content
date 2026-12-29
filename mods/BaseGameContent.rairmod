@@ -3,7 +3,7 @@
     "name": "BaseGameContent",
     "author": "Seiyria",
     "version": 1,
-    "savedAt": 1798215118424,
+    "savedAt": 1798559124515,
     "dependencies": []
   },
   "npcs": [
@@ -2389761,7 +2389761,7 @@
           "doesAttack": true,
           "casterAttackMessage": "You fling an acid arrow at %0!",
           "casterSfx": "combat-hit-spell",
-          "targetAttackMessage": "%0 hit you with an acid arrow you!",
+          "targetAttackMessage": "%0 hit you with an acid arrow!",
           "casterMessage": "",
           "targetMessage": ""
         },
